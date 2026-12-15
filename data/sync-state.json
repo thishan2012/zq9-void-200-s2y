@@ -28,6 +28,20 @@
       "title": "K.wav - Super Slowed + Reverb",
       "video_id": "5UUs2urigj8"
     },
+    "1S4P8PTYh4GbSMwlGsBlfi": {
+      "artists": [
+        "VXNGXANCE",
+        "TR4YM4N3"
+      ],
+      "channel": "shadow.xzp1",
+      "duration_s": 31,
+      "methods": 24,
+      "name": "NA PARADA - Super Slowed",
+      "seen_at": "2026-12-15T05:34:14+00:00",
+      "spotify_id": "1S4P8PTYh4GbSMwlGsBlfi",
+      "title": "| LIGHT YAGAMI EDIT | MONTAGEM PARADA SUPER SLOWED |",
+      "video_id": "0pKde3Cj7b8"
+    },
     "27727GzuI1l7RRhGR5LX3x": {
       "artists": [
         "Zericxxn"
@@ -40,6 +54,20 @@
       "spotify_id": "27727GzuI1l7RRhGR5LX3x",
       "title": "Raya (Slowed)",
       "video_id": "EzKubdskJUs"
+    },
+    "3aTyFs42hf7UwhQwHHOkf0": {
+      "artists": [
+        "PHONK ジ AROUND",
+        "Akuma Records"
+      ],
+      "channel": "Trap Woofer",
+      "duration_s": 58,
+      "methods": 24,
+      "name": "MONTAGEM SPREE",
+      "seen_at": "2026-12-15T05:20:32+00:00",
+      "spotify_id": "3aTyFs42hf7UwhQwHHOkf0",
+      "title": "PHONK ジ AROUND, Akuma Records & onxst - MONTAGEM SPREE (HARDSTYLE)",
+      "video_id": "NLZR92rJVk8"
     },
     "48QWXzmXQnSCT4M4DmRiKz": {
       "artists": [
@@ -133,59 +161,63 @@
     "accounts": {
       "0": {
         "exhausted": false,
-        "inserts": 174,
-        "units": 8714
+        "inserts": 93,
+        "units": 4660
       }
     },
-    "date": "2026-12-13",
-    "inserts": 174,
+    "date": "2026-12-14",
+    "inserts": 93,
     "keys": {
-      "0": 1106
+      "0": 224
     },
-    "searches": 9,
-    "units_used": 9820
+    "searches": 1,
+    "units_used": 4884
   },
   "skipped": {},
   "spotify": {
     "manual": {},
-    "manual_cleared_at": "2026-12-14T05:29:18+00:00"
+    "manual_cleared_at": "2026-12-15T05:35:33+00:00"
   },
   "stats": {
     "methods": {
       "ALBUM": {
-        "tried": 9,
+        "tried": 11,
         "won": 0
       },
       "ARTISTLESS": {
-        "tried": 10,
+        "tried": 12,
         "won": 1
       },
       "ARTISTS": {
-        "tried": 6,
+        "tried": 8,
         "won": 1
       },
       "BROKEN": {
-        "tried": 9,
+        "tried": 11,
         "won": 0
       },
       "CHANNEL": {
-        "tried": 38,
-        "won": 12
+        "tried": 48,
+        "won": 15
       },
       "CLEANARTIST": {
-        "tried": 9,
+        "tried": 11,
+        "won": 0
+      },
+      "COUNTRY": {
+        "tried": 1,
         "won": 0
       },
       "DESCTEXT": {
-        "tried": 9,
+        "tried": 11,
         "won": 0
       },
       "DETAIL": {
-        "tried": 171,
+        "tried": 229,
         "won": 0
       },
       "DUR+VER": {
-        "tried": 9,
+        "tried": 11,
         "won": 0
       },
       "DURATION": {
@@ -193,11 +225,11 @@
         "won": 0
       },
       "EXACT": {
-        "tried": 9,
+        "tried": 11,
         "won": 0
       },
       "FIELD": {
-        "tried": 9,
+        "tried": 11,
         "won": 0
       },
       "LINKED": {
@@ -205,66 +237,127 @@
         "won": 1
       },
       "LOOSE": {
-        "tried": 184,
+        "tried": 242,
         "won": 13
       },
       "REVERSED": {
-        "tried": 171,
-        "won": 124
+        "tried": 229,
+        "won": 167
       },
       "SHORT": {
         "tried": 3,
         "won": 0
       },
       "SINGLE": {
-        "tried": 29,
-        "won": 9
+        "tried": 41,
+        "won": 14
       },
       "SLOWED": {
-        "tried": 2,
+        "tried": 3,
         "won": 0
       },
       "SONGTAG": {
-        "tried": 9,
+        "tried": 11,
         "won": 0
       },
       "STRICT": {
-        "tried": 457,
-        "won": 277
+        "tried": 552,
+        "won": 314
       },
       "SUFFIX": {
-        "tried": 24,
-        "won": 13
+        "tried": 30,
+        "won": 17
       },
       "TITLEONLY": {
-        "tried": 9,
+        "tried": 11,
         "won": 0
       },
       "TOPIC": {
-        "tried": 26,
-        "won": 2
+        "tried": 33,
+        "won": 3
       },
       "TOPRESULT": {
-        "tried": 9,
+        "tried": 11,
         "won": 0
       },
       "UPLOADER": {
-        "tried": 9,
+        "tried": 11,
         "won": 0
       },
       "VARIANTS": {
-        "tried": 9,
+        "tried": 11,
         "won": 0
       },
       "WORDSET": {
-        "tried": 9,
+        "tried": 11,
         "won": 0
       }
     },
-    "runs": 6,
-    "total_added": 460
+    "runs": 7,
+    "total_added": 555
   },
   "synced": {
+    "00CwU1aFGMxTA32HB02Ydj": {
+      "added_at": "2026-12-15T05:34:44+00:00",
+      "artists": [
+        "NXGHT!"
+      ],
+      "family": "montagem fantastica::nxght",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "MONTAGEM FANTÁSTICA",
+      "spotify_added": true,
+      "spotify_id": "00CwU1aFGMxTA32HB02Ydj",
+      "youtube_added": true,
+      "youtube_video_id": "LAsE7UKVf0Q"
+    },
+    "01tqSVd6OI4PafEXoDcQdR": {
+      "added_at": "2026-12-15T05:30:34+00:00",
+      "artists": [
+        "Nakama",
+        "JAKMADSN",
+        "OUTL1NE"
+      ],
+      "family": "montagem maware::nakama",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "MONTAGEM MAWARE",
+      "spotify_added": true,
+      "spotify_id": "01tqSVd6OI4PafEXoDcQdR",
+      "youtube_added": true,
+      "youtube_video_id": "TR7sh3Di4eU"
+    },
+    "02WV97AwCxMDi3BONNuAs3": {
+      "added_at": "2026-12-15T05:34:31+00:00",
+      "artists": [
+        "Nakama",
+        "Mc Staff"
+      ],
+      "family": "sem saida::nakama",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "SEM SAÍDA",
+      "spotify_added": true,
+      "spotify_id": "02WV97AwCxMDi3BONNuAs3",
+      "youtube_added": true,
+      "youtube_video_id": "EoF76jL3mjY"
+    },
+    "02kfGSkJAkrAWG0Q0VZ1JF": {
+      "added_at": "2026-12-15T05:23:37+00:00",
+      "artists": [
+        "VXCA",
+        "SLOWERB",
+        "KRAZYMANE"
+      ],
+      "family": "montagem rabeta::vxca",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "MONTAGEM RABETA - SLOWED",
+      "spotify_added": true,
+      "spotify_id": "02kfGSkJAkrAWG0Q0VZ1JF",
+      "youtube_added": true,
+      "youtube_video_id": "S61N6AtCapI"
+    },
     "03ijQY1fVNsnO5z9CTFSJN": {
       "added_at": "2026-12-13T08:53:48+00:00",
       "artists": [
@@ -297,6 +390,20 @@
       "spotify_id": "03jhEh5CzE2wiceX7Fi7QA",
       "youtube_added": true,
       "youtube_video_id": "OLwlgKlLy00"
+    },
+    "03r4cQ96bDiq9NYPnDtWzm": {
+      "added_at": "2026-12-15T05:16:45+00:00",
+      "artists": [
+        "SCHWVFTY"
+      ],
+      "family": "mtg martal::schwvfty",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "MTG MARTAL - Super Slowed",
+      "spotify_added": true,
+      "spotify_id": "03r4cQ96bDiq9NYPnDtWzm",
+      "youtube_added": true,
+      "youtube_video_id": "-3S9pR1eDP4"
     },
     "05bWv4iUt1KaHtgc3T9FFM": {
       "added_at": "2026-12-13T05:22:12+00:00",
@@ -434,6 +541,22 @@
       "youtube_added": true,
       "youtube_video_id": "IlNy0xT7Ods"
     },
+    "0BmNd01SS5lRLGpB4qq5Hh": {
+      "added_at": "2026-12-15T05:25:39+00:00",
+      "artists": [
+        "IXZIYOL",
+        "envel!",
+        "Par1ce"
+      ],
+      "family": "montagem tribal::ixziyol",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "MONTAGEM TRIBAL",
+      "spotify_added": true,
+      "spotify_id": "0BmNd01SS5lRLGpB4qq5Hh",
+      "youtube_added": true,
+      "youtube_video_id": "VX6yVFJgZAc"
+    },
     "0CbNdp8eXp9snVmIxWo6wh": {
       "added_at": "2026-12-13T04:54:02+00:00",
       "artists": [
@@ -525,6 +648,20 @@
       "youtube_added": true,
       "youtube_video_id": "pP31tpfPneM"
     },
+    "0FZVTGnVmFul2QToA47yvj": {
+      "added_at": "2026-12-15T05:15:55+00:00",
+      "artists": [
+        "TEENWXVE"
+      ],
+      "family": "last chance funk::teenwxve",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "LAST CHANCE FUNK - Slowed Version",
+      "spotify_added": true,
+      "spotify_id": "0FZVTGnVmFul2QToA47yvj",
+      "youtube_added": true,
+      "youtube_video_id": "i-IlJUVljbM"
+    },
     "0GpU23YhuxwkVmtiQACIbS": {
       "added_at": "2026-12-13T05:33:45+00:00",
       "artists": [
@@ -542,6 +679,20 @@
       "youtube_added": true,
       "youtube_video_id": "0_O22SpI9lI"
     },
+    "0HxqPo2VXf7bGvyXWqRGWk": {
+      "added_at": "2026-12-15T05:18:09+00:00",
+      "artists": [
+        "drexxst"
+      ],
+      "family": "montagem islanda::drexxst",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "MONTAGEM ISLANDA",
+      "spotify_added": true,
+      "spotify_id": "0HxqPo2VXf7bGvyXWqRGWk",
+      "youtube_added": true,
+      "youtube_video_id": "GvmxjQrvWIU"
+    },
     "0LzDeQ8D3DhEQC38Q40cyD": {
       "added_at": "2026-12-13T08:45:23+00:00",
       "artists": [
@@ -557,6 +708,20 @@
       "spotify_id": "0LzDeQ8D3DhEQC38Q40cyD",
       "youtube_added": true,
       "youtube_video_id": "0KZBm3mzfRw"
+    },
+    "0N6sC7f6VYChn4QdZQNwnv": {
+      "added_at": "2026-12-15T05:24:49+00:00",
+      "artists": [
+        "SICXRIUS"
+      ],
+      "family": "montagem siliconade::sicxrius",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "MONTAGEM SILICONADE - Slowed",
+      "spotify_added": true,
+      "spotify_id": "0N6sC7f6VYChn4QdZQNwnv",
+      "youtube_added": true,
+      "youtube_video_id": "T4Yrz36Cv2A"
     },
     "0N9hdNuEPnbR3sLdpc2fod": {
       "added_at": "2026-11-11T21:37:04+00:00",
@@ -648,6 +813,23 @@
       "spotify_id": "0QJFFS8QKdvD5dz0QxIM7I",
       "youtube_added": true,
       "youtube_video_id": "Am8Yi6tjnVE"
+    },
+    "0RlAg5eHRXBfdmelqb4cm1": {
+      "added_at": "2026-12-15T05:31:00+00:00",
+      "artists": [
+        "Sayfalse",
+        "nulled.",
+        "RVNGE",
+        "Dj Samir"
+      ],
+      "family": "lua morte::sayfalse",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "LUA MORTE",
+      "spotify_added": true,
+      "spotify_id": "0RlAg5eHRXBfdmelqb4cm1",
+      "youtube_added": true,
+      "youtube_video_id": "e5FRlJuOIts"
     },
     "0RwKLSlLp4TQnl9PDWQLA3": {
       "added_at": "2026-12-14T05:26:00+00:00",
@@ -847,6 +1029,22 @@
       "youtube_added": true,
       "youtube_video_id": "rb45vTJNanM"
     },
+    "0Z5pQWE8thwzotgsb8mxVc": {
+      "added_at": "2026-12-15T05:35:21+00:00",
+      "artists": [
+        "PROD.UGL33",
+        "Pr0dYuzi",
+        "Mirai"
+      ],
+      "family": "brega do kompa::produgl33",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "BREGA DO KOMPA",
+      "spotify_added": true,
+      "spotify_id": "0Z5pQWE8thwzotgsb8mxVc",
+      "youtube_added": true,
+      "youtube_video_id": "9KRT8vDkGiI"
+    },
     "0Zz8YkkxOhWZK2ouPKlq0G": {
       "added_at": "2026-12-13T05:28:24+00:00",
       "artists": [
@@ -861,6 +1059,52 @@
       "spotify_id": "0Zz8YkkxOhWZK2ouPKlq0G",
       "youtube_added": true,
       "youtube_video_id": "AsUcDx0Hhsc"
+    },
+    "0a7ZkDd8otYUwPTfTefjAS": {
+      "added_at": "2026-12-15T05:29:34+00:00",
+      "artists": [
+        "SEKIMANE",
+        "SUNJI"
+      ],
+      "family": "beautiful moon funk::sekimane",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "BEAUTIFUL MOON FUNK",
+      "spotify_added": true,
+      "spotify_id": "0a7ZkDd8otYUwPTfTefjAS",
+      "youtube_added": true,
+      "youtube_video_id": "pfrXvtYR5fw"
+    },
+    "0ahwvcDwUmqx6nusFmPHxv": {
+      "added_at": "2026-12-15T05:18:26+00:00",
+      "artists": [
+        "LUMIX",
+        "KXRSED",
+        "LXSTFFACE",
+        "MC LyC4N"
+      ],
+      "family": "vazio eterno::lumix",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "VAZIO ETERNO - Slowed",
+      "spotify_added": true,
+      "spotify_id": "0ahwvcDwUmqx6nusFmPHxv",
+      "youtube_added": true,
+      "youtube_video_id": "tyynSOn091o"
+    },
+    "0aj2M7Xfrp3CPTU30snYyG": {
+      "added_at": "2026-12-15T05:27:52+00:00",
+      "artists": [
+        "SUNJI"
+      ],
+      "family": "bonito olhar::sunji",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "BONITO OLHAR",
+      "spotify_added": true,
+      "spotify_id": "0aj2M7Xfrp3CPTU30snYyG",
+      "youtube_added": true,
+      "youtube_video_id": "D7VdYEYKl0U"
     },
     "0bOk99yLFvoO95Tjz57FgS": {
       "added_at": "2026-12-13T05:07:02+00:00",
@@ -877,6 +1121,35 @@
       "spotify_id": "0bOk99yLFvoO95Tjz57FgS",
       "youtube_added": true,
       "youtube_video_id": "F7Ol4HS3JYk"
+    },
+    "0bX78pbnNAjgGMl4YSes7A": {
+      "added_at": "2026-12-15T05:30:48+00:00",
+      "artists": [
+        "DJ FKU",
+        "SXYGX"
+      ],
+      "family": "montagem angelico::djfku",
+      "isrc": "",
+      "method": "CHANNEL",
+      "name": "MONTAGEM ANGÉLICO",
+      "spotify_added": true,
+      "spotify_id": "0bX78pbnNAjgGMl4YSes7A",
+      "youtube_added": true,
+      "youtube_video_id": "Zp3CBW-MAJQ"
+    },
+    "0cDzL6zSq9WhTneFaD7Ey2": {
+      "added_at": "2026-12-15T05:32:53+00:00",
+      "artists": [
+        "bxkq"
+      ],
+      "family": "me lleva volver::bxkq",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "ME LLEVA VOLVER",
+      "spotify_added": true,
+      "spotify_id": "0cDzL6zSq9WhTneFaD7Ey2",
+      "youtube_added": true,
+      "youtube_video_id": "zFBLz98EI6g"
     },
     "0fBEsqcT3oMfhEGtJxEZxK": {
       "added_at": "2026-12-13T04:52:18+00:00",
@@ -1296,6 +1569,21 @@
       "youtube_added": true,
       "youtube_video_id": "6QeAixSyB2Y"
     },
+    "13lLDJet9jkET66w2ecGsk": {
+      "added_at": "2026-12-15T05:35:33+00:00",
+      "artists": [
+        "DJ KVNXD",
+        "DJ DYLANFK"
+      ],
+      "family": "montagem cozes abece::djkvnxd",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "MONTAGEM COZES ABECE - Slowed",
+      "spotify_added": true,
+      "spotify_id": "13lLDJet9jkET66w2ecGsk",
+      "youtube_added": true,
+      "youtube_video_id": "5qJ1c-lI32Y"
+    },
     "15DBmvOH2AbBPiljEY0HR1": {
       "added_at": "2026-12-13T08:45:49+00:00",
       "artists": [
@@ -1402,6 +1690,20 @@
       "spotify_id": "1BWVADC4sg6jXpnO2Le2SU",
       "youtube_added": false,
       "youtube_video_id": ""
+    },
+    "1Be5TJspwQyZmqiinR4VhH": {
+      "added_at": "2026-12-15T05:30:10+00:00",
+      "artists": [
+        "DJ FKU"
+      ],
+      "family": "leva tudo::djfku",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "LEVA TUDO",
+      "spotify_added": true,
+      "spotify_id": "1Be5TJspwQyZmqiinR4VhH",
+      "youtube_added": true,
+      "youtube_video_id": "ANyM5guX_Tk"
     },
     "1BoDSjzUW6Bjf8JjHmY6D2": {
       "added_at": "2026-12-13T05:10:00+00:00",
@@ -1526,6 +1828,20 @@
       "youtube_added": true,
       "youtube_video_id": "5oS00mOZCls"
     },
+    "1JcBvwpqPeAqmKUVX5JSNr": {
+      "added_at": "2026-12-15T05:28:03+00:00",
+      "artists": [
+        "YXII"
+      ],
+      "family": "yume mitai::yxii",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "YUME MITAI",
+      "spotify_added": true,
+      "spotify_id": "1JcBvwpqPeAqmKUVX5JSNr",
+      "youtube_added": true,
+      "youtube_video_id": "r7jqculaKAY"
+    },
     "1KuF0vl4lKo1EQNAJIlnZM": {
       "added_at": "2026-12-14T05:23:21+00:00",
       "artists": [
@@ -1541,6 +1857,20 @@
       "spotify_id": "1KuF0vl4lKo1EQNAJIlnZM",
       "youtube_added": true,
       "youtube_video_id": "ygWVaUiwVbs"
+    },
+    "1NG4IlSQPllPIUpXIQ0UxV": {
+      "added_at": "2026-12-15T05:14:43+00:00",
+      "artists": [
+        "SCHWVFTY"
+      ],
+      "family": "montagem jupiter::schwvfty",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "MONTAGEM JUPITER - Super Slowed",
+      "spotify_added": true,
+      "spotify_id": "1NG4IlSQPllPIUpXIQ0UxV",
+      "youtube_added": true,
+      "youtube_video_id": "So9lHp-6iew"
     },
     "1NOm51Hjetzn9WmlWlTaCv": {
       "added_at": "2026-11-11T21:30:38+00:00",
@@ -1571,6 +1901,20 @@
       "youtube_added": true,
       "youtube_video_id": "qmonDjuK8Ko"
     },
+    "1O6LIybBwZr2q9YoveyLWf": {
+      "added_at": "2026-12-15T05:17:02+00:00",
+      "artists": [
+        "ZXVREN"
+      ],
+      "family": "montagem delirio::zxvren",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "MONTAGEM DELÍRIO - Super Slowed",
+      "spotify_added": true,
+      "spotify_id": "1O6LIybBwZr2q9YoveyLWf",
+      "youtube_added": true,
+      "youtube_video_id": "X-r4nYoeo1k"
+    },
     "1O9cCXmNS6uGx73O0pQrNf": {
       "added_at": "2026-11-11T21:35:39+00:00",
       "artists": [
@@ -1599,6 +1943,21 @@
       "spotify_id": "1OIWCb6FuBUr9AFPOqyO0B",
       "youtube_added": true,
       "youtube_video_id": "wauk7RGyB9k"
+    },
+    "1QsI7J1d41j3XdvxRmSeLV": {
+      "added_at": "2026-12-15T05:27:04+00:00",
+      "artists": [
+        "DJ Angeos",
+        "MRL"
+      ],
+      "family": "aurea cosmica ( spatial)::djangeos",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "Áurea Cósmica (Instrumental Spatial)",
+      "spotify_added": true,
+      "spotify_id": "1QsI7J1d41j3XdvxRmSeLV",
+      "youtube_added": true,
+      "youtube_video_id": "eNbaPZbSg9I"
     },
     "1R96NBIdXeLeYHvstCJV1J": {
       "added_at": "2026-11-11T21:28:37+00:00",
@@ -1660,6 +2019,21 @@
       "spotify_id": "1RwglsXZwFZX1lTssArt3E",
       "youtube_added": true,
       "youtube_video_id": "Ms-77-Xse-8"
+    },
+    "1S4P8PTYh4GbSMwlGsBlfi": {
+      "added_at": "2026-12-15T05:34:19+00:00",
+      "artists": [
+        "VXNGXANCE",
+        "TR4YM4N3"
+      ],
+      "family": "na parada::vxngxance",
+      "isrc": "",
+      "method": "",
+      "name": "NA PARADA - Super Slowed",
+      "spotify_added": true,
+      "spotify_id": "1S4P8PTYh4GbSMwlGsBlfi",
+      "youtube_added": false,
+      "youtube_video_id": ""
     },
     "1TRtF78c1H33XEdI3HL8oY": {
       "added_at": "2026-12-13T08:46:32+00:00",
@@ -1762,6 +2136,20 @@
       "youtube_added": true,
       "youtube_video_id": "dT9iGMV9J-g"
     },
+    "1X8EETnLgvxE0OjLd4XJZE": {
+      "added_at": "2026-12-15T05:26:03+00:00",
+      "artists": [
+        "A1RZY"
+      ],
+      "family": "demora eterna::a1rzy",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "DEMORA ETERNA - Slowed",
+      "spotify_added": true,
+      "spotify_id": "1X8EETnLgvxE0OjLd4XJZE",
+      "youtube_added": true,
+      "youtube_video_id": "iKtH3WvTHHA"
+    },
     "1X8JvnG4nuoRGZ3jRHglkb": {
       "added_at": "2026-12-13T08:53:22+00:00",
       "artists": [
@@ -1775,6 +2163,20 @@
       "spotify_id": "1X8JvnG4nuoRGZ3jRHglkb",
       "youtube_added": true,
       "youtube_video_id": "n_MFVqAjJl0"
+    },
+    "1ZPszVMluDbqsEx9MJTjJd": {
+      "added_at": "2026-12-15T05:24:24+00:00",
+      "artists": [
+        "h6itam"
+      ],
+      "family": "funk sigilo::h6itam",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "FUNK SIGILO - SLOWED",
+      "spotify_added": true,
+      "spotify_id": "1ZPszVMluDbqsEx9MJTjJd",
+      "youtube_added": true,
+      "youtube_video_id": "qai2Qx_vduA"
     },
     "1Zv6j7Yb4deMDSAN5zAoRR": {
       "added_at": "2026-12-13T08:42:50+00:00",
@@ -1839,6 +2241,22 @@
       "spotify_id": "1du8PsDeGAzhPGXwOeOAYM",
       "youtube_added": true,
       "youtube_video_id": "JqYcvtDsqsg"
+    },
+    "1ghyrfp81XHvVrfGpYdaYF": {
+      "added_at": "2026-12-15T05:33:48+00:00",
+      "artists": [
+        "Dj Samir",
+        "Fyex",
+        "DJ David MM"
+      ],
+      "family": "montagem perdido::djsamir",
+      "isrc": "",
+      "method": "SINGLE",
+      "name": "MONTAGEM PERDIDO",
+      "spotify_added": true,
+      "spotify_id": "1ghyrfp81XHvVrfGpYdaYF",
+      "youtube_added": true,
+      "youtube_video_id": "_aeg1CQerOY"
     },
     "1iUcqWuTFgIteSnAItMMr0": {
       "added_at": "2026-12-14T05:22:39+00:00",
@@ -1919,6 +2337,21 @@
       "youtube_added": true,
       "youtube_video_id": "NE_0P-AN648"
     },
+    "1kmSd5kmmv6pCSCvYBnNbl": {
+      "added_at": "2026-12-15T05:17:34+00:00",
+      "artists": [
+        "Sayfalse",
+        "Nulteex"
+      ],
+      "family": "al nacer!::sayfalse",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "AL NACER!",
+      "spotify_added": true,
+      "spotify_id": "1kmSd5kmmv6pCSCvYBnNbl",
+      "youtube_added": true,
+      "youtube_video_id": "kPf9i6Wef7M"
+    },
     "1n4WoR95X3ZbTwjSDZGKSv": {
       "added_at": "2026-11-11T21:29:38+00:00",
       "artists": [
@@ -1949,6 +2382,20 @@
       "youtube_added": true,
       "youtube_video_id": "bqwomfQFyVE"
     },
+    "1o5CxhCwQw2ZIH04C6ZfRI": {
+      "added_at": "2026-12-15T05:27:40+00:00",
+      "artists": [
+        "Awake Kyoto"
+      ],
+      "family": "montagem brinquedo::awakekyoto",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "MONTAGEM BRINQUEDO",
+      "spotify_added": true,
+      "spotify_id": "1o5CxhCwQw2ZIH04C6ZfRI",
+      "youtube_added": true,
+      "youtube_video_id": "r7U2RBpCDPs"
+    },
     "1oJrFpyc1rLK87veGmS5eg": {
       "added_at": "2026-12-14T05:21:40+00:00",
       "artists": [
@@ -1965,6 +2412,21 @@
       "spotify_id": "1oJrFpyc1rLK87veGmS5eg",
       "youtube_added": true,
       "youtube_video_id": "jewDN-uC2T4"
+    },
+    "1qu88Pav6cAK4qPzYtSStc": {
+      "added_at": "2026-12-15T05:30:22+00:00",
+      "artists": [
+        "ANDROMEDA",
+        "elysian."
+      ],
+      "family": "montagem pedestal::andromeda",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "MONTAGEM PEDESTAL",
+      "spotify_added": true,
+      "spotify_id": "1qu88Pav6cAK4qPzYtSStc",
+      "youtube_added": true,
+      "youtube_video_id": "87HoA99SnGI"
     },
     "1srnKzXZ3Hf8dJ2c0GLkP5": {
       "added_at": "2026-12-14T05:15:03+00:00",
@@ -2129,6 +2591,22 @@
       "youtube_added": true,
       "youtube_video_id": "2-IGXIEbdG4"
     },
+    "1yfVq84z3POE9KAyvtlX7Z": {
+      "added_at": "2026-12-15T05:33:10+00:00",
+      "artists": [
+        "DJ Raulipues",
+        "DJ FANGZ",
+        "TrongKien"
+      ],
+      "family": "sleeping city funk::djraulipues",
+      "isrc": "",
+      "method": "SUFFIX",
+      "name": "Sleeping City Funk",
+      "spotify_added": true,
+      "spotify_id": "1yfVq84z3POE9KAyvtlX7Z",
+      "youtube_added": true,
+      "youtube_video_id": "ugGmsKYxm9I"
+    },
     "1zWIXOa25IC8rEXIDaZE3b": {
       "added_at": "2026-12-13T05:20:05+00:00",
       "artists": [
@@ -2144,6 +2622,20 @@
       "youtube_added": true,
       "youtube_video_id": "iKxnbYWg9pI"
     },
+    "1zwQ7sRBfhrYNlQI9LKKvI": {
+      "added_at": "2026-12-15T05:19:18+00:00",
+      "artists": [
+        "DJ Asul"
+      ],
+      "family": "no era amor::djasul",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "NO ERA AMOR - Super Slowed",
+      "spotify_added": true,
+      "spotify_id": "1zwQ7sRBfhrYNlQI9LKKvI",
+      "youtube_added": true,
+      "youtube_video_id": "jeBWsObq-L0"
+    },
     "214JUbmsgqr6qH7XSRjITw": {
       "added_at": "2026-12-13T05:34:00+00:00",
       "artists": [
@@ -2157,6 +2649,21 @@
       "spotify_id": "214JUbmsgqr6qH7XSRjITw",
       "youtube_added": true,
       "youtube_video_id": "ZM2QV79ujCE"
+    },
+    "22KB1OR86fzMCor2RtywNi": {
+      "added_at": "2026-12-15T05:21:20+00:00",
+      "artists": [
+        "drexxst",
+        "kxta."
+      ],
+      "family": "day funk::drexxst",
+      "isrc": "",
+      "method": "SUFFIX",
+      "name": "DAY FUNK",
+      "spotify_added": true,
+      "spotify_id": "22KB1OR86fzMCor2RtywNi",
+      "youtube_added": true,
+      "youtube_video_id": "SSjNezefQaA"
     },
     "22SUcCm1m9xT6sAg2sU1fS": {
       "added_at": "2026-12-13T08:55:05+00:00",
@@ -2217,6 +2724,20 @@
       "spotify_id": "23EScVbg0b9DKeEHP1izPy",
       "youtube_added": true,
       "youtube_video_id": "rB2Qn7xvjV4"
+    },
+    "241v0MAwsGDwPAG3CmcssG": {
+      "added_at": "2026-12-15T05:31:26+00:00",
+      "artists": [
+        "Eternxlkz"
+      ],
+      "family": "sobe a mao::eternxlkz",
+      "isrc": "",
+      "method": "CHANNEL",
+      "name": "SOBE A MÃO",
+      "spotify_added": true,
+      "spotify_id": "241v0MAwsGDwPAG3CmcssG",
+      "youtube_added": true,
+      "youtube_video_id": "0xf65u4z8d4"
     },
     "24k2dOcuhXmGMIkWhPiW4c": {
       "added_at": "2026-12-13T05:01:05+00:00",
@@ -2293,6 +2814,20 @@
       "youtube_added": true,
       "youtube_video_id": "hphT7GApBHU"
     },
+    "2A5esrhnbiTfmqCe66u3Gq": {
+      "added_at": "2026-12-15T05:13:33+00:00",
+      "artists": [
+        "SUNJI"
+      ],
+      "family": "montagem debandado::sunji",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "MONTAGEM DEBANDADO (Slowed)",
+      "spotify_added": true,
+      "spotify_id": "2A5esrhnbiTfmqCe66u3Gq",
+      "youtube_added": true,
+      "youtube_video_id": "9B900IMCJMA"
+    },
     "2AKknUUVo72AGKwgvgXe3R": {
       "added_at": "2026-12-13T08:49:27+00:00",
       "artists": [
@@ -2322,6 +2857,21 @@
       "youtube_added": true,
       "youtube_video_id": "p5D7DPzpFxM"
     },
+    "2EM0v77lK0zRj0csSRkY4A": {
+      "added_at": "2026-12-15T05:28:27+00:00",
+      "artists": [
+        "BellyJay",
+        "Maklsh"
+      ],
+      "family": "odoroyo::bellyjay",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "ODOROYO",
+      "spotify_added": true,
+      "spotify_id": "2EM0v77lK0zRj0csSRkY4A",
+      "youtube_added": true,
+      "youtube_video_id": "e1tNd70njnE"
+    },
     "2EN4qOoleCa4CTZnk5aYqt": {
       "added_at": "2026-11-11T21:34:46+00:00",
       "artists": [
@@ -2336,6 +2886,51 @@
       "spotify_id": "2EN4qOoleCa4CTZnk5aYqt",
       "youtube_added": true,
       "youtube_video_id": "e0JsQN6iTEI"
+    },
+    "2FnkrCrbXJuebXxnVtXiHI": {
+      "added_at": "2026-12-15T05:16:28+00:00",
+      "artists": [
+        "Jmilton",
+        "MC Xangai"
+      ],
+      "family": "vem vem::jmilton",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "Vem Vem",
+      "spotify_added": true,
+      "spotify_id": "2FnkrCrbXJuebXxnVtXiHI",
+      "youtube_added": true,
+      "youtube_video_id": "v9yKpRcQazI"
+    },
+    "2Fz1MqTyN5cdK1hBsQNIpa": {
+      "added_at": "2026-12-15T05:13:51+00:00",
+      "artists": [
+        "drexxst",
+        "DNLXXL8",
+        "MC K3"
+      ],
+      "family": "montagem tumba::drexxst",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "MONTAGEM TUMBA (Slowed)",
+      "spotify_added": true,
+      "spotify_id": "2Fz1MqTyN5cdK1hBsQNIpa",
+      "youtube_added": true,
+      "youtube_video_id": "H19Sl6JzLuE"
+    },
+    "2HLZKBkvwyP9jvrtgQPF4Z": {
+      "added_at": "2026-12-15T05:33:36+00:00",
+      "artists": [
+        "LYKYOR"
+      ],
+      "family": "vei vai tremer::lykyor",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "VEI VAI TREMER",
+      "spotify_added": true,
+      "spotify_id": "2HLZKBkvwyP9jvrtgQPF4Z",
+      "youtube_added": true,
+      "youtube_video_id": "002x4VIoq9w"
     },
     "2HZB36OdMinzcn0CgaFGne": {
       "added_at": "2026-12-13T05:07:53+00:00",
@@ -2412,6 +3007,22 @@
       "youtube_added": true,
       "youtube_video_id": "miB6ZtDp8Jk"
     },
+    "2MTkSMlBH0xMAcrrDb1iTM": {
+      "added_at": "2026-12-15T05:32:04+00:00",
+      "artists": [
+        "KVRMV",
+        "Habazane",
+        "m3tamir"
+      ],
+      "family": "vai lenta::kvrmv",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "VAI LENTA",
+      "spotify_added": true,
+      "spotify_id": "2MTkSMlBH0xMAcrrDb1iTM",
+      "youtube_added": true,
+      "youtube_video_id": "DyXjJ5k4WGA"
+    },
     "2MuAyQjsWPuMgEiCw0RIzy": {
       "added_at": "2026-12-13T04:57:20+00:00",
       "artists": [
@@ -2425,6 +3036,21 @@
       "spotify_id": "2MuAyQjsWPuMgEiCw0RIzy",
       "youtube_added": true,
       "youtube_video_id": "Y6BaXri6uZU"
+    },
+    "2MulGlul97zUv7708O1mxF": {
+      "added_at": "2026-12-15T05:16:12+00:00",
+      "artists": [
+        "nlanx",
+        "KHANX_X"
+      ],
+      "family": "montagem parada::nlanx",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "Montagem Parada",
+      "spotify_added": true,
+      "spotify_id": "2MulGlul97zUv7708O1mxF",
+      "youtube_added": true,
+      "youtube_video_id": "CBXMjxfCrQ4"
     },
     "2MzMxS2bByjQdbxt4tmkzI": {
       "added_at": "2026-12-13T05:09:23+00:00",
@@ -2442,6 +3068,22 @@
       "spotify_id": "2MzMxS2bByjQdbxt4tmkzI",
       "youtube_added": true,
       "youtube_video_id": "pSycTvtN7d8"
+    },
+    "2OHcq36FHgNz7WmZeEA7OV": {
+      "added_at": "2026-12-15T05:21:58+00:00",
+      "artists": [
+        "qaraqshy",
+        "!Nxght",
+        "ZNVUTY"
+      ],
+      "family": "dia de fiesta::qaraqshy",
+      "isrc": "",
+      "method": "SINGLE",
+      "name": "Dia De Fiesta - Slowed",
+      "spotify_added": true,
+      "spotify_id": "2OHcq36FHgNz7WmZeEA7OV",
+      "youtube_added": true,
+      "youtube_video_id": "WlweIWbbQb0"
     },
     "2RHqXwSQb7h5zntvWUGdMP": {
       "added_at": "2026-11-11T21:31:41+00:00",
@@ -2488,6 +3130,36 @@
       "spotify_id": "2SplsSsN4a8jhnnvUxNdyK",
       "youtube_added": true,
       "youtube_video_id": "55AI09L_5dI"
+    },
+    "2Tp2YibEFrKpvMTJSw2C4w": {
+      "added_at": "2026-12-15T05:20:50+00:00",
+      "artists": [
+        "OTVphonk",
+        "ZERTAL"
+      ],
+      "family": "montagem tentana::otvphonk",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "MONTAGEM TENTANA - Ultra Slowed",
+      "spotify_added": true,
+      "spotify_id": "2Tp2YibEFrKpvMTJSw2C4w",
+      "youtube_added": true,
+      "youtube_video_id": "KT5Ahb-ucE4"
+    },
+    "2UbLtO7CH3jhez0n2T7uDC": {
+      "added_at": "2026-12-15T05:28:56+00:00",
+      "artists": [
+        "ANDROMEDA",
+        "elysian."
+      ],
+      "family": "montagem coma::andromeda",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "MONTAGEM COMA",
+      "spotify_added": true,
+      "spotify_id": "2UbLtO7CH3jhez0n2T7uDC",
+      "youtube_added": true,
+      "youtube_video_id": "Sfv6OmOB1W4"
     },
     "2VvjZUwAAzGGruEIpEpUMp": {
       "added_at": "2026-12-13T08:43:29+00:00",
@@ -2563,6 +3235,50 @@
       "youtube_added": true,
       "youtube_video_id": "JawhRv1cO4s"
     },
+    "2YcbX220kK1DfO54U7J7Ee": {
+      "added_at": "2026-12-15T05:29:10+00:00",
+      "artists": [
+        "SXYGX"
+      ],
+      "family": "funk dominar::sxygx",
+      "isrc": "",
+      "method": "SUFFIX",
+      "name": "FUNK DOMINAR",
+      "spotify_added": true,
+      "spotify_id": "2YcbX220kK1DfO54U7J7Ee",
+      "youtube_added": true,
+      "youtube_video_id": "VlgeVBQWVd4"
+    },
+    "2YlgW0hIG64ldygDbGp4HM": {
+      "added_at": "2026-12-15T05:21:33+00:00",
+      "artists": [
+        "DYGO"
+      ],
+      "family": "montagem buda::dygo",
+      "isrc": "",
+      "method": "CHANNEL",
+      "name": "MONTAGEM BUDA - Slowed + Reverb",
+      "spotify_added": true,
+      "spotify_id": "2YlgW0hIG64ldygDbGp4HM",
+      "youtube_added": true,
+      "youtube_video_id": "hYAUvTrvy5c"
+    },
+    "2ZqbxwgsRgc0FJyalgqwpD": {
+      "added_at": "2026-12-15T05:24:14+00:00",
+      "artists": [
+        "BRYX",
+        "CASTXFF",
+        "O LENHADOR"
+      ],
+      "family": "toma fala::bryx",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "TOMA FALA - SLOWED",
+      "spotify_added": true,
+      "spotify_id": "2ZqbxwgsRgc0FJyalgqwpD",
+      "youtube_added": true,
+      "youtube_video_id": "CBl_13KXCI0"
+    },
     "2aGc2WeY3XKwC92scLjb1H": {
       "added_at": "2026-12-13T05:10:57+00:00",
       "artists": [
@@ -2578,6 +3294,23 @@
       "spotify_id": "2aGc2WeY3XKwC92scLjb1H",
       "youtube_added": true,
       "youtube_video_id": "Shu01PV6mr8"
+    },
+    "2cbxj8sawxD8tIz4IARGWA": {
+      "added_at": "2026-12-15T05:23:49+00:00",
+      "artists": [
+        "DJ KVNXD",
+        "Dj Zidzz",
+        "BRTS7",
+        "DJ ALGUS ZL"
+      ],
+      "family": "nervy funk::djkvnxd",
+      "isrc": "",
+      "method": "SINGLE",
+      "name": "Nervy Funk - Ultra Slowed",
+      "spotify_added": true,
+      "spotify_id": "2cbxj8sawxD8tIz4IARGWA",
+      "youtube_added": true,
+      "youtube_video_id": "aSTcs2RWbh4"
     },
     "2d8mKjXrTuoPj4HN2Zjmhw": {
       "added_at": "2026-12-14T05:18:13+00:00",
@@ -2747,6 +3480,39 @@
       "youtube_added": true,
       "youtube_video_id": "DoM3DiFnXxM"
     },
+    "2pxd1twbEISRBkESqcG02o": {
+      "added_at": "2026-12-15T05:23:12+00:00",
+      "artists": [
+        "h6itam",
+        "-Prey",
+        "Habazane",
+        "Scythermane",
+        "MC LyC4N"
+      ],
+      "family": "her funk::h6itam",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "HER FUNK",
+      "spotify_added": true,
+      "spotify_id": "2pxd1twbEISRBkESqcG02o",
+      "youtube_added": true,
+      "youtube_video_id": "rFlR2OGHVFM"
+    },
+    "2qOqaXJY81cQZzTDsX1FT8": {
+      "added_at": "2026-12-15T05:28:15+00:00",
+      "artists": [
+        "DJ FKU",
+        "FEELMANE"
+      ],
+      "family": "montagem princessa::djfku",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "MONTAGEM PRINCESSA",
+      "spotify_added": true,
+      "spotify_id": "2qOqaXJY81cQZzTDsX1FT8",
+      "youtube_added": true,
+      "youtube_video_id": "8Qp0QrqoJ2k"
+    },
     "2r2vr5ujMEZN9hJzwwc6Jk": {
       "added_at": "2026-12-14T05:27:39+00:00",
       "artists": [
@@ -2825,6 +3591,21 @@
       "spotify_id": "2ve1Mb0G8NcaiSiWJQl7JK",
       "youtube_added": true,
       "youtube_video_id": "2VV_ox3XXzg"
+    },
+    "2wXSEIkA0hooMX8XvkfJKe": {
+      "added_at": "2026-12-15T05:32:29+00:00",
+      "artists": [
+        "KHAOS",
+        "vultury"
+      ],
+      "family": "no balancar::khaos",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "NO BALANCAR",
+      "spotify_added": true,
+      "spotify_id": "2wXSEIkA0hooMX8XvkfJKe",
+      "youtube_added": true,
+      "youtube_video_id": "OuG2g6n68-E"
     },
     "30MjovsjcmkwQWZC2mdLtR": {
       "added_at": "2026-12-13T05:24:18+00:00",
@@ -3054,6 +3835,21 @@
       "youtube_added": true,
       "youtube_video_id": "BCy749RCsr4"
     },
+    "3Gs4VPVieQvahQxwtU7FI2": {
+      "added_at": "2026-12-15T05:21:02+00:00",
+      "artists": [
+        "KUTE",
+        "Mc Menor Do Alvorada"
+      ],
+      "family": "montagem shuffle::kute",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "MONTAGEM SHUFFLE",
+      "spotify_added": true,
+      "spotify_id": "3Gs4VPVieQvahQxwtU7FI2",
+      "youtube_added": true,
+      "youtube_video_id": "9-wbcJPfODI"
+    },
     "3H1fOxCx2xJYuhYyKA82Y3": {
       "added_at": "2026-12-14T05:14:35+00:00",
       "artists": [
@@ -3086,6 +3882,36 @@
       "spotify_id": "3HdAht2TJ3o9LYTSSPwOBN",
       "youtube_added": true,
       "youtube_video_id": "PSxliJcGQiw"
+    },
+    "3IkPUU6f9lormjwost4DcV": {
+      "added_at": "2026-12-15T05:26:40+00:00",
+      "artists": [
+        "Yxunng"
+      ],
+      "family": "montagem legiao::yxunng",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "MONTAGEM LEGIÃO",
+      "spotify_added": true,
+      "spotify_id": "3IkPUU6f9lormjwost4DcV",
+      "youtube_added": true,
+      "youtube_video_id": "AQY5uzauQug"
+    },
+    "3LVWYbR4uU6i7qB5FP5qGq": {
+      "added_at": "2026-12-15T05:25:51+00:00",
+      "artists": [
+        "NUNEZ",
+        "Zonuk",
+        "Zeyvex"
+      ],
+      "family": "tapao no rabo::nunez",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "TAPÃO NO RABO (Slowed)",
+      "spotify_added": true,
+      "spotify_id": "3LVWYbR4uU6i7qB5FP5qGq",
+      "youtube_added": true,
+      "youtube_video_id": "hsATfk59Pak"
     },
     "3LySotPXhTc30UwJJUPCGX": {
       "added_at": "2026-12-13T05:27:57+00:00",
@@ -3315,6 +4141,37 @@
       "youtube_added": true,
       "youtube_video_id": "JQLfh7VQ91A"
     },
+    "3ZEUbnmVPwGRhLm28QzXkI": {
+      "added_at": "2026-12-15T05:19:36+00:00",
+      "artists": [
+        "1HXSX",
+        "wnorg17"
+      ],
+      "family": "revenge::1hxsx",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "REVENGE - Super Slowed",
+      "spotify_added": true,
+      "spotify_id": "3ZEUbnmVPwGRhLm28QzXkI",
+      "youtube_added": true,
+      "youtube_video_id": "bmW4Ida1n5A"
+    },
+    "3Zsxfzqdvkk3NLfdycGgzu": {
+      "added_at": "2026-12-15T05:29:45+00:00",
+      "artists": [
+        "PHONK ジ AROUND",
+        "$HXGGY",
+        "SMXLE"
+      ],
+      "family": "montagem encontrar::phonkシaround",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "MONTAGEM ENCONTRAR",
+      "spotify_added": true,
+      "spotify_id": "3Zsxfzqdvkk3NLfdycGgzu",
+      "youtube_added": true,
+      "youtube_video_id": "iBryxdxUq-M"
+    },
     "3aKRWoxp1juAKFJekQimWu": {
       "added_at": "2026-11-11T21:29:56+00:00",
       "artists": [
@@ -3328,6 +4185,35 @@
       "spotify_id": "3aKRWoxp1juAKFJekQimWu",
       "youtube_added": true,
       "youtube_video_id": "ZxSgImC8IiQ"
+    },
+    "3aPXIrIYdHFXxldC88YEe9": {
+      "added_at": "2026-12-15T05:25:14+00:00",
+      "artists": [
+        "iNyix"
+      ],
+      "family": "bachi corazon::inyix",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "BACHI CORAZON",
+      "spotify_added": true,
+      "spotify_id": "3aPXIrIYdHFXxldC88YEe9",
+      "youtube_added": true,
+      "youtube_video_id": "XdM_V0JxufY"
+    },
+    "3aTyFs42hf7UwhQwHHOkf0": {
+      "added_at": "2026-12-15T05:20:37+00:00",
+      "artists": [
+        "PHONK ジ AROUND",
+        "Akuma Records"
+      ],
+      "family": "montagem spree::phonkシaround",
+      "isrc": "",
+      "method": "",
+      "name": "MONTAGEM SPREE",
+      "spotify_added": true,
+      "spotify_id": "3aTyFs42hf7UwhQwHHOkf0",
+      "youtube_added": false,
+      "youtube_video_id": ""
     },
     "3c5Mnlez9S2dDIRjFHfDk0": {
       "added_at": "2026-12-14T05:27:00+00:00",
@@ -3423,6 +4309,20 @@
       "youtube_added": true,
       "youtube_video_id": "0lllyhlxh04"
     },
+    "3hOm0pymmMAYotTJks6VER": {
+      "added_at": "2026-12-15T05:26:52+00:00",
+      "artists": [
+        "DJ DRAGON ZL"
+      ],
+      "family": "montagem reactor::djdragonzl",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "MONTAGEM REACTOR",
+      "spotify_added": true,
+      "spotify_id": "3hOm0pymmMAYotTJks6VER",
+      "youtube_added": true,
+      "youtube_video_id": "D2rncB4CYTQ"
+    },
     "3hkqp9V8ulFGAiWSmBy8FZ": {
       "added_at": "2026-12-13T05:24:05+00:00",
       "artists": [
@@ -3436,6 +4336,21 @@
       "spotify_id": "3hkqp9V8ulFGAiWSmBy8FZ",
       "youtube_added": true,
       "youtube_video_id": "Jd-vdVOwTXs"
+    },
+    "3iSOHkk8Mhd0a1mUYbY7t2": {
+      "added_at": "2026-12-15T05:27:28+00:00",
+      "artists": [
+        "Kazuha",
+        "NXNOSLIKX"
+      ],
+      "family": "baile do pluggnb 2::kazuha",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "Baile Do Pluggnb 2",
+      "spotify_added": true,
+      "spotify_id": "3iSOHkk8Mhd0a1mUYbY7t2",
+      "youtube_added": true,
+      "youtube_video_id": "ezVwu5heTCU"
     },
     "3j0VEN0oksUQgQXI34LbFT": {
       "added_at": "2026-11-11T21:35:19+00:00",
@@ -3623,6 +4538,37 @@
       "youtube_added": true,
       "youtube_video_id": "BVerg00xHSE"
     },
+    "3sofwBEiHmLrpZitHOu65G": {
+      "added_at": "2026-12-15T05:27:16+00:00",
+      "artists": [
+        "iNyix",
+        "SamuelCG",
+        "iilxaan"
+      ],
+      "family": "cintura::inyix",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "CINTURA - Slowed",
+      "spotify_added": true,
+      "spotify_id": "3sofwBEiHmLrpZitHOu65G",
+      "youtube_added": true,
+      "youtube_video_id": "aPJn0-XKaCU"
+    },
+    "3tIP6r7tAVXRJ6obhlYljv": {
+      "added_at": "2026-12-15T05:15:39+00:00",
+      "artists": [
+        "MGDJ",
+        "stzynmxne"
+      ],
+      "family": "toma taka::mgdj",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "TOMA TAKA (Slowed)",
+      "spotify_added": true,
+      "spotify_id": "3tIP6r7tAVXRJ6obhlYljv",
+      "youtube_added": true,
+      "youtube_video_id": "Jyom92b5YTk"
+    },
     "3tkwn07IHs9v8Uj9CzDqhK": {
       "added_at": "2026-12-13T05:10:25+00:00",
       "artists": [
@@ -3652,6 +4598,24 @@
       "spotify_id": "3tq2xUCIz5mStB9YajS6SP",
       "youtube_added": true,
       "youtube_video_id": "EIS7fp3jgK0"
+    },
+    "3tzAXLGsDWpa8Q11nJBE7A": {
+      "added_at": "2026-12-15T05:19:54+00:00",
+      "artists": [
+        "ToufG",
+        "DJ RDC",
+        "-Prey",
+        "SWZ",
+        "MC Tigrão"
+      ],
+      "family": "montagem laco::toufg",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "MONTAGEM LAÇO",
+      "spotify_added": true,
+      "spotify_id": "3tzAXLGsDWpa8Q11nJBE7A",
+      "youtube_added": true,
+      "youtube_video_id": "d3YEHilNHmA"
     },
     "3xKiwIV30I5j38UFfvEgQ5": {
       "added_at": "2026-11-11T21:28:13+00:00",
@@ -3807,6 +4771,36 @@
       "youtube_added": true,
       "youtube_video_id": "3IHCai4_CFM"
     },
+    "47axm7iUVsoklcmiJkmk4R": {
+      "added_at": "2026-12-15T05:19:02+00:00",
+      "artists": [
+        "ZXVREN"
+      ],
+      "family": "montagem pedrua::zxvren",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "MONTAGEM PEDRUA - Slowed",
+      "spotify_added": true,
+      "spotify_id": "47axm7iUVsoklcmiJkmk4R",
+      "youtube_added": true,
+      "youtube_video_id": "9AJ4E0_b6So"
+    },
+    "48LCHnOwvmKgSsDwItyTnW": {
+      "added_at": "2026-12-15T05:25:01+00:00",
+      "artists": [
+        "MC K3",
+        "DJ Kai 01",
+        "Crowholl"
+      ],
+      "family": "hardsequence::mck3",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "HARDSEQUENCE",
+      "spotify_added": true,
+      "spotify_id": "48LCHnOwvmKgSsDwItyTnW",
+      "youtube_added": true,
+      "youtube_video_id": "LofT3y9Ku8E"
+    },
     "48QWXzmXQnSCT4M4DmRiKz": {
       "added_at": "2026-12-13T05:04:55+00:00",
       "artists": [
@@ -3822,6 +4816,53 @@
       "spotify_id": "48QWXzmXQnSCT4M4DmRiKz",
       "youtube_added": false,
       "youtube_video_id": ""
+    },
+    "48WnIIBbnttcwUQ77MBoMI": {
+      "added_at": "2026-12-15T05:14:27+00:00",
+      "artists": [
+        "ATLXS",
+        "MXZI",
+        "Itamar Mc"
+      ],
+      "family": "montagem ladrao::atlxs",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "MONTAGEM LADRAO",
+      "spotify_added": true,
+      "spotify_id": "48WnIIBbnttcwUQ77MBoMI",
+      "youtube_added": true,
+      "youtube_video_id": "3wgrWjN-vKI"
+    },
+    "49t3uvN9hUNefdvtaD6HBj": {
+      "added_at": "2026-12-15T05:17:51+00:00",
+      "artists": [
+        "Yb Wasg'ood",
+        "Ariis",
+        "MC PR"
+      ],
+      "family": "luna bala::ybwasgood",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "LUNA BALA - Slowed",
+      "spotify_added": true,
+      "spotify_id": "49t3uvN9hUNefdvtaD6HBj",
+      "youtube_added": true,
+      "youtube_video_id": "X-6qe5oPSjI"
+    },
+    "4AeDqXvAzrqaqMMouuWYwx": {
+      "added_at": "2026-12-15T05:28:44+00:00",
+      "artists": [
+        "ZXKAI",
+        "LOSTOV"
+      ],
+      "family": "montagem volta::zxkai",
+      "isrc": "",
+      "method": "SUFFIX",
+      "name": "MONTAGEM VOLTA",
+      "spotify_added": true,
+      "spotify_id": "4AeDqXvAzrqaqMMouuWYwx",
+      "youtube_added": true,
+      "youtube_video_id": "y1WU8uG4TDc"
     },
     "4BC2zLt6239G98pIYbplSe": {
       "added_at": "2026-12-13T08:45:11+00:00",
@@ -3869,6 +4910,36 @@
       "youtube_added": true,
       "youtube_video_id": "siHnhY_XdJQ"
     },
+    "4CdFhK8D7bn5Qe6wvmuEwH": {
+      "added_at": "2026-12-15T05:24:36+00:00",
+      "artists": [
+        "Rakhim",
+        "Khim",
+        "ayv1o"
+      ],
+      "family": "fendi 2::rakhim",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "Fendi 2",
+      "spotify_added": true,
+      "spotify_id": "4CdFhK8D7bn5Qe6wvmuEwH",
+      "youtube_added": true,
+      "youtube_video_id": "sjmcXTn7rqI"
+    },
+    "4ElpJov37xL3weU8XGekqt": {
+      "added_at": "2026-12-15T05:32:41+00:00",
+      "artists": [
+        "SUNJI"
+      ],
+      "family": "mizu mizu::sunji",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "MIZU MIZU",
+      "spotify_added": true,
+      "spotify_id": "4ElpJov37xL3weU8XGekqt",
+      "youtube_added": true,
+      "youtube_video_id": "Bs6l_cnjs24"
+    },
     "4Et06KydtglekKAYvknn8v": {
       "added_at": "2026-12-14T05:10:43+00:00",
       "artists": [
@@ -3883,6 +4954,22 @@
       "spotify_id": "4Et06KydtglekKAYvknn8v",
       "youtube_added": true,
       "youtube_video_id": "oZkrN3qETk4"
+    },
+    "4FYRP5OY1pjZtLOCHZYBRQ": {
+      "added_at": "2026-12-15T05:22:11+00:00",
+      "artists": [
+        "Sayfalse",
+        "Scythermane",
+        "TRXSHBXY"
+      ],
+      "family": "esse cara!::sayfalse",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "ESSE CARA!",
+      "spotify_added": true,
+      "spotify_id": "4FYRP5OY1pjZtLOCHZYBRQ",
+      "youtube_added": true,
+      "youtube_video_id": "0M1ZpUemn_A"
     },
     "4HbOxSPmhghI3BxpLq0CBv": {
       "added_at": "2026-12-13T05:28:46+00:00",
@@ -3990,6 +5077,22 @@
       "spotify_id": "4Kqj42pgiIMmTmN2KBrCUs",
       "youtube_added": true,
       "youtube_video_id": "8RzkY7piA04"
+    },
+    "4LkkRLP8pldQer1YRrHwkx": {
+      "added_at": "2026-12-15T05:34:57+00:00",
+      "artists": [
+        "Sayfalse",
+        "Yb Wasg'ood",
+        "Ariis"
+      ],
+      "family": "los voltaje::sayfalse",
+      "isrc": "",
+      "method": "SINGLE",
+      "name": "LOS VOLTAJE",
+      "spotify_added": true,
+      "spotify_id": "4LkkRLP8pldQer1YRrHwkx",
+      "youtube_added": true,
+      "youtube_video_id": "gCESZzZ4Z38"
     },
     "4MjNFPrMh8lRhmOceBums5": {
       "added_at": "2026-12-13T05:31:39+00:00",
@@ -4126,6 +5229,20 @@
       "spotify_id": "4UNeXHftqUCn1ldFMrD16a",
       "youtube_added": true,
       "youtube_video_id": "CBO6kDPQn54"
+    },
+    "4UtxtpEf5Umk6WMr6jSpjl": {
+      "added_at": "2026-12-15T05:22:23+00:00",
+      "artists": [
+        "DJ FKU"
+      ],
+      "family": "montagem suingue::djfku",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "MONTAGEM SUINGUE",
+      "spotify_added": true,
+      "spotify_id": "4UtxtpEf5Umk6WMr6jSpjl",
+      "youtube_added": true,
+      "youtube_video_id": "u_8o95Xip6c"
     },
     "4VxHNd5MtxTACi7tAUBKkn": {
       "added_at": "2026-11-11T21:28:02+00:00",
@@ -4518,6 +5635,35 @@
       "youtube_added": true,
       "youtube_video_id": "mbXoC_UCQf4"
     },
+    "4wcvhtJ0Ho8RQqkJ0R3mgY": {
+      "added_at": "2026-12-15T05:31:52+00:00",
+      "artists": [
+        "bxkq"
+      ],
+      "family": "quiera volver::bxkq",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "QUIERA VOLVER",
+      "spotify_added": true,
+      "spotify_id": "4wcvhtJ0Ho8RQqkJ0R3mgY",
+      "youtube_added": true,
+      "youtube_video_id": "ZCa-yC_2_dc"
+    },
+    "4wiDgwZLYKJqe1jbVTAEjC": {
+      "added_at": "2026-12-15T05:14:09+00:00",
+      "artists": [
+        "xxennie",
+        "NVSTLEX"
+      ],
+      "family": "zomboid funk::xxennie",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "ZOMBOID FUNK (Slowed)",
+      "spotify_added": true,
+      "spotify_id": "4wiDgwZLYKJqe1jbVTAEjC",
+      "youtube_added": true,
+      "youtube_video_id": "v5ZumvqZXFQ"
+    },
     "4wuwhgQpDfFCqn4J2Jimxh": {
       "added_at": "2026-12-13T05:05:07+00:00",
       "artists": [
@@ -4770,6 +5916,35 @@
       "youtube_added": true,
       "youtube_video_id": "6Ft2alSYxTs"
     },
+    "5B3XokeGO69IVjwCf1ogfI": {
+      "added_at": "2026-12-15T05:32:17+00:00",
+      "artists": [
+        "WUYS"
+      ],
+      "family": "sombra viva::wuys",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "SOMBRA VIVA",
+      "spotify_added": true,
+      "spotify_id": "5B3XokeGO69IVjwCf1ogfI",
+      "youtube_added": true,
+      "youtube_video_id": "fQvpfPUn-Vg"
+    },
+    "5BK5lTc47Lmk8t8URacUZ1": {
+      "added_at": "2026-12-15T05:29:22+00:00",
+      "artists": [
+        "MC QD",
+        "Mondback"
+      ],
+      "family": "ela comanda::mcqd",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "ELA COMANDA",
+      "spotify_added": true,
+      "spotify_id": "5BK5lTc47Lmk8t8URacUZ1",
+      "youtube_added": true,
+      "youtube_video_id": "T4oNNJd8hRQ"
+    },
     "5BvgAg2CSkUNbOoNjegNln": {
       "added_at": "2026-11-11T21:38:45+00:00",
       "artists": [
@@ -4815,6 +5990,21 @@
       "spotify_id": "5DNPWA983gS96FPfmFT8F8",
       "youtube_added": true,
       "youtube_video_id": "Uyjr-hrefuI"
+    },
+    "5EKH1lbAiycR1EP7VwzfLv": {
+      "added_at": "2026-12-15T05:31:13+00:00",
+      "artists": [
+        "BellyJay",
+        "Eluvo"
+      ],
+      "family": "montagem koe::bellyjay",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "MONTAGEM KOE",
+      "spotify_added": true,
+      "spotify_id": "5EKH1lbAiycR1EP7VwzfLv",
+      "youtube_added": true,
+      "youtube_video_id": "29_5It81w_I"
     },
     "5FQxObdGmY8cnQseM6hsRN": {
       "added_at": "2026-12-13T08:50:14+00:00",
@@ -4905,6 +6095,21 @@
       "spotify_id": "5MQaaiMI7H5b8vpubJnkwc",
       "youtube_added": true,
       "youtube_video_id": "0z216NMJEMo"
+    },
+    "5OuXaasoj8SR4fuPhiNSMD": {
+      "added_at": "2026-12-15T05:35:09+00:00",
+      "artists": [
+        "Jmilton",
+        "rxpid"
+      ],
+      "family": "montagem panama::jmilton",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "Montagem Panama",
+      "spotify_added": true,
+      "spotify_id": "5OuXaasoj8SR4fuPhiNSMD",
+      "youtube_added": true,
+      "youtube_video_id": "NpDtCEbjpeY"
     },
     "5PCxV3GpVTrxluKiv3RSR1": {
       "added_at": "2026-12-13T08:39:56+00:00",
@@ -5245,6 +6450,21 @@
       "youtube_added": false,
       "youtube_video_id": ""
     },
+    "5cu6gONulxjvLYFrLvQbt4": {
+      "added_at": "2026-12-15T05:23:25+00:00",
+      "artists": [
+        "2KE",
+        "MC K.K"
+      ],
+      "family": "banditas::2ke",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "BANDITAS",
+      "spotify_added": true,
+      "spotify_id": "5cu6gONulxjvLYFrLvQbt4",
+      "youtube_added": true,
+      "youtube_video_id": "xRuqVpkJE5I"
+    },
     "5dLEeaQwN4U5gNW9bzrmBZ": {
       "added_at": "2026-12-13T05:27:45+00:00",
       "artists": [
@@ -5405,6 +6625,21 @@
       "youtube_added": true,
       "youtube_video_id": "M0a_E63GckQ"
     },
+    "5s9JKS0P0exKgwLe4yCjAK": {
+      "added_at": "2026-12-15T05:22:48+00:00",
+      "artists": [
+        "Jmilton",
+        "Itamar Mc"
+      ],
+      "family": "montagem bandido::jmilton",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "Montagem Bandido",
+      "spotify_added": true,
+      "spotify_id": "5s9JKS0P0exKgwLe4yCjAK",
+      "youtube_added": true,
+      "youtube_video_id": "8byZNA0cZj4"
+    },
     "5tvKAzf93j1Lz54Lq2cxu7": {
       "added_at": "2026-11-11T13:09:15+00:00",
       "artists": [
@@ -5497,6 +6732,23 @@
       "youtube_added": true,
       "youtube_video_id": "DMRe-cYY_6g"
     },
+    "5wL1rfbptkoRqTGHj229GO": {
+      "added_at": "2026-12-15T05:29:58+00:00",
+      "artists": [
+        "Kazuha",
+        "NXNOSLIKX",
+        "YXII",
+        "melovrant"
+      ],
+      "family": "montagem shirugami::kazuha",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "MONTAGEM SHIRUGAMI",
+      "spotify_added": true,
+      "spotify_id": "5wL1rfbptkoRqTGHj229GO",
+      "youtube_added": true,
+      "youtube_video_id": "fvAiR666BRY"
+    },
     "5wQoPfP09xh1bECAllI4Le": {
       "added_at": "2026-12-13T05:19:53+00:00",
       "artists": [
@@ -5526,6 +6778,21 @@
       "spotify_id": "5xYErwbL3lG5KTaVozQblG",
       "youtube_added": true,
       "youtube_video_id": "l6OxBaWf8Sg"
+    },
+    "5ymkm3U65CzrLbij6eerzp": {
+      "added_at": "2026-12-15T05:18:45+00:00",
+      "artists": [
+        "GXMZ",
+        "Repsaj"
+      ],
+      "family": "clima lindo::gxmz",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "CLIMA LINDO - SLOWED",
+      "spotify_added": true,
+      "spotify_id": "5ymkm3U65CzrLbij6eerzp",
+      "youtube_added": true,
+      "youtube_video_id": "nF5EVdpgLZE"
     },
     "5ywTzUjFVhmR8mjXXfTqT2": {
       "added_at": "2026-11-11T21:35:26+00:00",
@@ -5939,6 +7206,21 @@
       "youtube_added": true,
       "youtube_video_id": "nKqLV6EzlL8"
     },
+    "6Kv5SsNUceqYraAVHJalcZ": {
+      "added_at": "2026-12-15T05:17:20+00:00",
+      "artists": [
+        "NXVA",
+        "WRXITH"
+      ],
+      "family": "sin mirar::nxva",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "SIN MIRAR",
+      "spotify_added": true,
+      "spotify_id": "6Kv5SsNUceqYraAVHJalcZ",
+      "youtube_added": true,
+      "youtube_video_id": "RaJm4VQ1lNo"
+    },
     "6L0gd83bDLA3izkQ29KhJp": {
       "added_at": "2026-12-13T08:47:19+00:00",
       "artists": [
@@ -5952,6 +7234,20 @@
       "spotify_id": "6L0gd83bDLA3izkQ29KhJp",
       "youtube_added": true,
       "youtube_video_id": "0v4itL2JeBg"
+    },
+    "6LU9nbHyPvbEG94yZFKePA": {
+      "added_at": "2026-12-15T05:26:28+00:00",
+      "artists": [
+        "GHXL!"
+      ],
+      "family": "montagem patrulla::ghxl",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "MONTAGEM PATRULLA",
+      "spotify_added": true,
+      "spotify_id": "6LU9nbHyPvbEG94yZFKePA",
+      "youtube_added": true,
+      "youtube_video_id": "fAGx3OJaDLs"
     },
     "6O1Ij6gQFtcAV05sgYg4z0": {
       "added_at": "2026-12-13T05:02:32+00:00",
@@ -6058,6 +7354,22 @@
       "youtube_added": true,
       "youtube_video_id": "B9eqOVLlFd0"
     },
+    "6Vu4eq4ewLSjAvMutNNRJq": {
+      "added_at": "2026-12-15T05:33:23+00:00",
+      "artists": [
+        "NXNOSLIKX",
+        "Kazuha",
+        "melovrant"
+      ],
+      "family": "mirai::nxnoslikx",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "MIRAI",
+      "spotify_added": true,
+      "spotify_id": "6Vu4eq4ewLSjAvMutNNRJq",
+      "youtube_added": true,
+      "youtube_video_id": "semRY6PjF9k"
+    },
     "6XJbP8m11mL7fkrpgrDCJC": {
       "added_at": "2026-12-13T04:56:30+00:00",
       "artists": [
@@ -6073,6 +7385,37 @@
       "youtube_added": true,
       "youtube_video_id": "49EJ5ERgXwM"
     },
+    "6YAK1Sle1Wl7jOurqwWCfh": {
+      "added_at": "2026-12-15T05:21:46+00:00",
+      "artists": [
+        "DJ DUARTE",
+        "DJ ORBITAL",
+        "Dj Rs"
+      ],
+      "family": "montagem camera lenta::djduarte",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "MONTAGEM CAMERA LENTA",
+      "spotify_added": true,
+      "spotify_id": "6YAK1Sle1Wl7jOurqwWCfh",
+      "youtube_added": true,
+      "youtube_video_id": "1bOEM3-_0-g"
+    },
+    "6aoAhqYfraCSza8JXAOKoP": {
+      "added_at": "2026-12-15T05:26:15+00:00",
+      "artists": [
+        "luc wall",
+        "iNyix"
+      ],
+      "family": "vem pro mar::lucwall",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "VEM PRO MAR",
+      "spotify_added": true,
+      "spotify_id": "6aoAhqYfraCSza8JXAOKoP",
+      "youtube_added": true,
+      "youtube_video_id": "6P02ZX8AAxo"
+    },
     "6eC8U3G5GCK7R5LFF1MOr6": {
       "added_at": "2026-12-14T05:20:58+00:00",
       "artists": [
@@ -6087,6 +7430,20 @@
       "spotify_id": "6eC8U3G5GCK7R5LFF1MOr6",
       "youtube_added": true,
       "youtube_video_id": "bVnCknNwAsk"
+    },
+    "6f1quGoa3yMxvvhBWg5LF3": {
+      "added_at": "2026-12-15T05:20:09+00:00",
+      "artists": [
+        "2KE"
+      ],
+      "family": "cala boca pxta::2ke",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "CALA BOCA PXTA - Slowed",
+      "spotify_added": true,
+      "spotify_id": "6f1quGoa3yMxvvhBWg5LF3",
+      "youtube_added": true,
+      "youtube_video_id": "Qtf_6oGSNq0"
     },
     "6fVbi01n3BVeOtbDaZkLNx": {
       "added_at": "2026-12-14T05:10:55+00:00",
@@ -6193,6 +7550,22 @@
       "spotify_id": "6k4xtGtcJwKYv91G2SZfIx",
       "youtube_added": true,
       "youtube_video_id": "zzjOv2Rcwpo"
+    },
+    "6lVhiaK01sj1prWH8lkOSg": {
+      "added_at": "2026-12-15T05:24:02+00:00",
+      "artists": [
+        "DJ RA1ZY",
+        "prodbydxm",
+        "DJ FallThox"
+      ],
+      "family": "montagem beleza eterea::djra1zy",
+      "isrc": "",
+      "method": "SINGLE",
+      "name": "Montagem Beleza Etérea- Ultra Slowed",
+      "spotify_added": true,
+      "spotify_id": "6lVhiaK01sj1prWH8lkOSg",
+      "youtube_added": true,
+      "youtube_video_id": "LMblkDtkyIE"
     },
     "6lYJvzDvsXpJOARC2vrgIn": {
       "added_at": "2026-12-13T05:06:36+00:00",
@@ -6433,6 +7806,22 @@
       "youtube_added": true,
       "youtube_video_id": "Uzos_GJmM6E"
     },
+    "766e5QUvZsDcxHBKtR7ybm": {
+      "added_at": "2026-12-15T05:25:26+00:00",
+      "artists": [
+        "nordjkpl",
+        "DJ JL3 DA ZN",
+        "vyn"
+      ],
+      "family": "automotivo magia terrorifica (edited)::nordjkpl",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "Automotivo Magia Terrorifica (Edited)",
+      "spotify_added": true,
+      "spotify_id": "766e5QUvZsDcxHBKtR7ybm",
+      "youtube_added": true,
+      "youtube_video_id": "DcX3BgA2Jmo"
+    },
     "769AxPMOqVapHP7T9QB5cE": {
       "added_at": "2026-11-11T21:38:10+00:00",
       "artists": [
@@ -6600,6 +7989,24 @@
       "youtube_added": true,
       "youtube_video_id": "b0ABPTCfMj0"
     },
+    "7FKR7TgA4tnDZgGUxtmSyp": {
+      "added_at": "2026-12-15T05:22:35+00:00",
+      "artists": [
+        "TRXSHBXY",
+        "zarzour",
+        "DJ VIBER",
+        "WXCHSXN",
+        "Mc Kitinho"
+      ],
+      "family": "montagem amostra::trxshbxy",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "MONTAGEM AMOSTRA",
+      "spotify_added": true,
+      "spotify_id": "7FKR7TgA4tnDZgGUxtmSyp",
+      "youtube_added": true,
+      "youtube_video_id": "ESL5t4Y7qCQ"
+    },
     "7FMNXaSRkIloKqOoyaz094": {
       "added_at": "2026-12-14T05:17:59+00:00",
       "artists": [
@@ -6675,6 +8082,20 @@
       "spotify_id": "7IAVFoUi78ytqIjBhbuwmr",
       "youtube_added": true,
       "youtube_video_id": "HQtV1xXYVEo"
+    },
+    "7IBqHkoP94VrgYKVns4eNz": {
+      "added_at": "2026-12-15T05:23:00+00:00",
+      "artists": [
+        "Ariis"
+      ],
+      "family": "funk do bounce::ariis",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "FUNK DO BOUNCE (Slowed)",
+      "spotify_added": true,
+      "spotify_id": "7IBqHkoP94VrgYKVns4eNz",
+      "youtube_added": true,
+      "youtube_video_id": "8uKG7A6U7PY"
     },
     "7IOVHqYnu2nNNkQzrnlmuf": {
       "added_at": "2026-12-13T05:21:47+00:00",
@@ -6782,6 +8203,38 @@
       "spotify_id": "7b6PUfoNuN3cpinPqMxgcT",
       "youtube_added": true,
       "youtube_video_id": "U8T_TwEGTWA"
+    },
+    "7bpMGEqW6icOuk1SIyKnYl": {
+      "added_at": "2026-12-15T05:15:05+00:00",
+      "artists": [
+        "WRXITH",
+        "NXVA",
+        "DJ ALPHOEUS",
+        "kxta."
+      ],
+      "family": "funk talento::wrxith",
+      "isrc": "",
+      "method": "TOPIC",
+      "name": "FUNK TALENTO",
+      "spotify_added": true,
+      "spotify_id": "7bpMGEqW6icOuk1SIyKnYl",
+      "youtube_added": true,
+      "youtube_video_id": "WyZ1GI9onU8"
+    },
+    "7bvyIoxMy5nIil1FBqZ71C": {
+      "added_at": "2026-12-15T05:31:39+00:00",
+      "artists": [
+        "MGD",
+        "KPHK"
+      ],
+      "family": "montagem harahetta::mgd",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "MONTAGEM HARAHETTA",
+      "spotify_added": true,
+      "spotify_id": "7bvyIoxMy5nIil1FBqZ71C",
+      "youtube_added": true,
+      "youtube_video_id": "MWggS3FhjRM"
     },
     "7c8O4zckFt9oHKeRxH6A9A": {
       "added_at": "2026-12-13T05:29:48+00:00",
@@ -6907,6 +8360,20 @@
       "spotify_id": "7hCUHXMZknrymWCyeMx8B6",
       "youtube_added": true,
       "youtube_video_id": "Hd5nXTyaXZg"
+    },
+    "7hl1REazG2eMQwYLEsMhhz": {
+      "added_at": "2026-12-15T05:15:22+00:00",
+      "artists": [
+        "Ariis"
+      ],
+      "family": "gozalo::ariis",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "GOZALO",
+      "spotify_added": true,
+      "spotify_id": "7hl1REazG2eMQwYLEsMhhz",
+      "youtube_added": true,
+      "youtube_video_id": "QUH0_vbeggQ"
     },
     "7iQ5StKc6MpFzPrD7ryNun": {
       "added_at": "2026-11-11T21:32:04+00:00",
@@ -7322,6 +8789,78 @@
       ],
       "tries": 1
     },
+    "1S4P8PTYh4GbSMwlGsBlfi": {
+      "artists": [
+        "VXNGXANCE",
+        "TR4YM4N3"
+      ],
+      "last_try": "2026-12-15T05:34:14+00:00",
+      "name": "NA PARADA - Super Slowed",
+      "spotify_id": "1S4P8PTYh4GbSMwlGsBlfi",
+      "tried_methods": [
+        "STRICT",
+        "LOOSE",
+        "DETAIL",
+        "REVERSED",
+        "SINGLE",
+        "CHANNEL",
+        "TOPIC",
+        "SUFFIX",
+        "ARTISTS",
+        "ARTISTLESS",
+        "EXACT",
+        "WORDSET",
+        "SLOWED",
+        "UPLOADER",
+        "FIELD",
+        "VARIANTS",
+        "DUR+VER",
+        "CLEANARTIST",
+        "TITLEONLY",
+        "SONGTAG",
+        "DESCTEXT",
+        "BROKEN",
+        "ALBUM",
+        "TOPRESULT"
+      ],
+      "tries": 1
+    },
+    "3aTyFs42hf7UwhQwHHOkf0": {
+      "artists": [
+        "PHONK ジ AROUND",
+        "Akuma Records"
+      ],
+      "last_try": "2026-12-15T05:20:32+00:00",
+      "name": "MONTAGEM SPREE",
+      "spotify_id": "3aTyFs42hf7UwhQwHHOkf0",
+      "tried_methods": [
+        "STRICT",
+        "LOOSE",
+        "DETAIL",
+        "REVERSED",
+        "SINGLE",
+        "CHANNEL",
+        "TOPIC",
+        "SUFFIX",
+        "COUNTRY",
+        "ARTISTS",
+        "ARTISTLESS",
+        "EXACT",
+        "WORDSET",
+        "UPLOADER",
+        "FIELD",
+        "VARIANTS",
+        "DUR+VER",
+        "CLEANARTIST",
+        "TITLEONLY",
+        "SONGTAG",
+        "DESCTEXT",
+        "BROKEN",
+        "ALBUM",
+        "TOPRESULT"
+      ],
+      "tries": 1
+    },
     "48QWXzmXQnSCT4M4DmRiKz": {
       "artists": [
         "DJ RAYO MUSIC",
@@ -7499,7 +9038,7 @@
       "tries": 1
     }
   },
-  "updated_at": "2026-12-14T05:29:49+00:00",
+  "updated_at": "2026-12-15T05:36:01+00:00",
   "version": 1,
   "version_duplicates": {
     "00Cp8KiC8Y6chEQN87jTxz": {
@@ -7539,6 +9078,18 @@
       "kept_spotify_id": "5CZnPM3qoKzNtr2a9r0rSb",
       "name": "FUNK MANDALA - SLOWED",
       "spotify_id": "0OO5AgEGrdYPovFSPLFBHm"
+    },
+    "0Pc767nHJYSdWvnMjLyC5r": {
+      "artists": [
+        "ATLXS",
+        "DJ FKU"
+      ],
+      "at": "2026-12-15T05:18:45+00:00",
+      "family": "montagem rebola::atlxs",
+      "kept_name": "MONTAGEM REBOLA",
+      "kept_spotify_id": "1W9VNBag0ffSt4oPixJqj3",
+      "name": "MONTAGEM REBOLA",
+      "spotify_id": "0Pc767nHJYSdWvnMjLyC5r"
     },
     "0VGmHgIiuqjSklJuq407Pv": {
       "artists": [
@@ -7628,6 +9179,17 @@
       "name": "MONTAGEM ALQUIMIA - SLOWED",
       "spotify_id": "0vmFuEhyHR8SbOhDFq021Y"
     },
+    "0xTqTmhP9yREaOC2guE4VR": {
+      "artists": [
+        "SCHWVFTY"
+      ],
+      "at": "2026-12-15T05:13:51+00:00",
+      "family": "montagem ringo::schwvfty",
+      "kept_name": "MONTAGEM RINGO",
+      "kept_spotify_id": "0V0g8HLvsEq4RchdqQI3xS",
+      "name": "MONTAGEM RINGO - Ultra Slowed",
+      "spotify_id": "0xTqTmhP9yREaOC2guE4VR"
+    },
     "0z85gew8SrMCbKobMWvSCL": {
       "artists": [
         "Zericxxn"
@@ -7663,6 +9225,31 @@
       "kept_spotify_id": "6B824isc8d8CztOVYvCKgj",
       "name": "DEIXA CAIR - ULTRA SLOWED",
       "spotify_id": "16y88pcoMOPqRmM6ZenskY"
+    },
+    "19e98JuvuIOhSRYEbRhOA6": {
+      "artists": [
+        "ICEDMANE",
+        "DYSMANE"
+      ],
+      "at": "2026-12-15T05:31:52+00:00",
+      "family": "funk criminal::icedmane",
+      "kept_name": "FUNK CRIMINAL - SLOWED",
+      "kept_spotify_id": "0orvncykYQy4mPnIAdhhKM",
+      "name": "FUNK CRIMINAL",
+      "spotify_id": "19e98JuvuIOhSRYEbRhOA6"
+    },
+    "1GZh8uCYzMfPekyuWgejlB": {
+      "artists": [
+        "KVRXD",
+        "SEKIMANE",
+        "Dj Samir"
+      ],
+      "at": "2026-12-15T05:17:20+00:00",
+      "family": "montagem perigosa::kvrxd",
+      "kept_name": "MONTAGEM PERIGOSA",
+      "kept_spotify_id": "32PWlSVSnzo3T1abc6DBMg",
+      "name": "MONTAGEM PERIGOSA",
+      "spotify_id": "1GZh8uCYzMfPekyuWgejlB"
     },
     "1HOfVRxlZSrRxwdU9khv6p": {
       "artists": [
@@ -7727,6 +9314,31 @@
       "name": "MONTAGEM RITMADA",
       "spotify_id": "1RKQqPHZL9peNjXsM1zKUR"
     },
+    "1RgthvloLMYL8A9xf478RZ": {
+      "artists": [
+        "AKXNESHIVA",
+        "Avenxir",
+        "HamiBeats"
+      ],
+      "at": "2026-12-15T05:27:04+00:00",
+      "family": "montagem unknown::akxneshiva",
+      "kept_name": "MONTAGEM UNKNOWN - Slowed",
+      "kept_spotify_id": "62n9gOtXkZZM4ielTvJI00",
+      "name": "MONTAGEM UNKNOWN",
+      "spotify_id": "1RgthvloLMYL8A9xf478RZ"
+    },
+    "1WEdTLnRBREuJGDfc2NL9Z": {
+      "artists": [
+        "-Prey",
+        "ZMAJOR"
+      ],
+      "at": "2026-12-15T05:13:33+00:00",
+      "family": "supersonico::prey",
+      "kept_name": "SUPERSÓNICO",
+      "kept_spotify_id": "7tRFajzVxGmns7ISvKHhQt",
+      "name": "SUPERSÓNICO (Slowed)",
+      "spotify_id": "1WEdTLnRBREuJGDfc2NL9Z"
+    },
     "1Y2v3Mm5vvTCHwIH37GSm6": {
       "artists": [
         "nightfxrce"
@@ -7775,6 +9387,18 @@
       "name": "FUNK SHENANIGANS - Slowed",
       "spotify_id": "1eLyig3YihFf2Vqvyy5kbH"
     },
+    "1iY8AsoJewePqPurGncPyi": {
+      "artists": [
+        "Hwungii",
+        "DJ VGK1"
+      ],
+      "at": "2026-12-15T05:29:34+00:00",
+      "family": "voce na mira::hwungii",
+      "kept_name": "VOCE NA MIRA - Super Slowed",
+      "kept_spotify_id": "16vX8IXjNF9ZvUD3ROx8iR",
+      "name": "VOCE NA MIRA",
+      "spotify_id": "1iY8AsoJewePqPurGncPyi"
+    },
     "1uQAznQVhzTPDW3nDe5f7O": {
       "artists": [
         "Nakama",
@@ -7789,6 +9413,17 @@
       "name": "JOGADA - Slowed",
       "spotify_id": "1uQAznQVhzTPDW3nDe5f7O"
     },
+    "23QykKm0oBLFclWWiAEkhh": {
+      "artists": [
+        "Anitor"
+      ],
+      "at": "2026-12-15T05:25:51+00:00",
+      "family": "vai pesando::anitor",
+      "kept_name": "VAI PESANDO - SLOWED",
+      "kept_spotify_id": "30MjovsjcmkwQWZC2mdLtR",
+      "name": "VAI PESANDO",
+      "spotify_id": "23QykKm0oBLFclWWiAEkhh"
+    },
     "26jBSXDX6E1vXUfA1XjR3X": {
       "artists": [
         "Dynamiqs.",
@@ -7800,6 +9435,30 @@
       "kept_spotify_id": "7iVV1orcO3VVGSlGd2jwkS",
       "name": "DOWNPOUR FUNK - Sped Up",
       "spotify_id": "26jBSXDX6E1vXUfA1XjR3X"
+    },
+    "2Gs0iF27my40p0dANv2rAg": {
+      "artists": [
+        "MXZI",
+        "Dj Samir",
+        "DJ Javi26"
+      ],
+      "at": "2026-12-15T05:15:22+00:00",
+      "family": "montagem xonada::mxzi",
+      "kept_name": "MONTAGEM XONADA",
+      "kept_spotify_id": "05bWv4iUt1KaHtgc3T9FFM",
+      "name": "MONTAGEM XONADA",
+      "spotify_id": "2Gs0iF27my40p0dANv2rAg"
+    },
+    "2RYceSFkjYSjG81ghvr6Vu": {
+      "artists": [
+        "iNyix"
+      ],
+      "at": "2026-12-15T05:27:16+00:00",
+      "family": "bachi corazon::inyix",
+      "kept_name": "BACHI CORAZON",
+      "kept_spotify_id": "3aPXIrIYdHFXxldC88YEe9",
+      "name": "BACHI CORAZON (Ultra Slowed)",
+      "spotify_id": "2RYceSFkjYSjG81ghvr6Vu"
     },
     "2gkzhha8GYFcAzkJ5s21oh": {
       "artists": [
@@ -7813,6 +9472,19 @@
       "kept_spotify_id": "0UCfR7PhvdMvRhUi8MkDg0",
       "name": "ESPECTRO - Slowed",
       "spotify_id": "2gkzhha8GYFcAzkJ5s21oh"
+    },
+    "2p6y5Uyyygj7FRwPL9vPnH": {
+      "artists": [
+        "Irokz",
+        "TESOROX",
+        "DJ Zarek"
+      ],
+      "at": "2026-12-15T05:26:28+00:00",
+      "family": "rayelo::irokz",
+      "kept_name": "RAYELO",
+      "kept_spotify_id": "16ha64XFrAJ1iPYmsGTRS7",
+      "name": "RAYELO - Sped Up",
+      "spotify_id": "2p6y5Uyyygj7FRwPL9vPnH"
     },
     "2qULNclT3J4EXVwh44O5EU": {
       "artists": [
@@ -7863,6 +9535,20 @@
       "name": "VOCE NA MIRA - Slowed",
       "spotify_id": "37CaSYZIi8GMTtkvfP2nut"
     },
+    "37Fz5el5bW6g6MxeMs30Jb": {
+      "artists": [
+        "SPORBLIX",
+        "Pxter",
+        "Anitor",
+        "HugeBoi"
+      ],
+      "at": "2026-12-15T05:33:23+00:00",
+      "family": "funk baka::sporblix",
+      "kept_name": "FUNK BAKA",
+      "kept_spotify_id": "7FMNXaSRkIloKqOoyaz094",
+      "name": "FUNK BAKA - SLOWED",
+      "spotify_id": "37Fz5el5bW6g6MxeMs30Jb"
+    },
     "3GvbQVBRYHMfUlNzoiAElD": {
       "artists": [
         "Dj Samir",
@@ -7875,6 +9561,19 @@
       "kept_spotify_id": "4dw4J5rKq8KhC73fvku9hK",
       "name": "TAPA TOMA",
       "spotify_id": "3GvbQVBRYHMfUlNzoiAElD"
+    },
+    "3GyISaONiZVAbc7HWOJZuT": {
+      "artists": [
+        "Paizo",
+        "DJ LXILL",
+        "DJ FallThox"
+      ],
+      "at": "2026-12-15T05:35:09+00:00",
+      "family": "montagem domer::paizo",
+      "kept_name": "MONTAGEM DOMER - Super Slowed",
+      "kept_spotify_id": "2h4amIvI8Qi2k7IFK3igKZ",
+      "name": "MONTAGEM DOMER",
+      "spotify_id": "3GyISaONiZVAbc7HWOJZuT"
     },
     "3Hy4aqXZEfHlj1c9DHSBfY": {
       "artists": [
@@ -8000,6 +9699,17 @@
       "name": "MTG DIABÓLICA - Slowed",
       "spotify_id": "41VUZsSkeASHMCE5U3BFBw"
     },
+    "45u8UpBqkFm94tEuMi28KP": {
+      "artists": [
+        "DJ FKU"
+      ],
+      "at": "2026-12-15T05:27:40+00:00",
+      "family": "montagem eclipse::djfku",
+      "kept_name": "MONTAGEM ECLIPSE - Slowed",
+      "kept_spotify_id": "6x2vym34INCnV2nRo5Y3Yf",
+      "name": "MONTAGEM ECLIPSE",
+      "spotify_id": "45u8UpBqkFm94tEuMi28KP"
+    },
     "47tBHjoRaWJNX8ISIsF8Ew": {
       "artists": [
         "DJ Asul"
@@ -8072,6 +9782,20 @@
       "name": "DOWNPOUR FUNK - Slowed",
       "spotify_id": "4TyrbzmvU0FMpdUOeV7L4k"
     },
+    "4US0uzr5PYVZ0nltbPelfD": {
+      "artists": [
+        "Dj Samir",
+        "ANMANE",
+        "Habazane",
+        "nulled."
+      ],
+      "at": "2026-12-15T05:18:45+00:00",
+      "family": "luna vem::djsamir",
+      "kept_name": "LUNA VEM - Slowed",
+      "kept_spotify_id": "5XKlisREjh3YCedAz4uWfL",
+      "name": "LUNA VEM",
+      "spotify_id": "4US0uzr5PYVZ0nltbPelfD"
+    },
     "50q6ojOkbr0IKpDrjoLBX7": {
       "artists": [
         "yatashi",
@@ -8097,6 +9821,45 @@
       "kept_spotify_id": "2MzMxS2bByjQdbxt4tmkzI",
       "name": "MONTAGEM ELDER - ULTRA SLOWED",
       "spotify_id": "542GmJnZdihZ4AGNexXokX"
+    },
+    "54veCY5M8Y9k92idKlJZ44": {
+      "artists": [
+        "QMIIR"
+      ],
+      "at": "2026-12-15T05:21:33+00:00",
+      "family": "sempero::qmiir",
+      "kept_name": "SEMPERO - Slowed",
+      "kept_spotify_id": "12pHPpjdutwB28tP4sX5T2",
+      "name": "SEMPERO - Slowed",
+      "spotify_id": "54veCY5M8Y9k92idKlJZ44"
+    },
+    "5Bj7r4eLyBRuAOBHe1CkXW": {
+      "artists": [
+        "Dj Samir",
+        "Nulteex",
+        "John Bis.T",
+        "RXDXVIL"
+      ],
+      "at": "2026-12-15T05:30:22+00:00",
+      "family": "montagem elder::djsamir",
+      "kept_name": "MONTAGEM ELDER - SLOWED",
+      "kept_spotify_id": "2MzMxS2bByjQdbxt4tmkzI",
+      "name": "MONTAGEM ELDER",
+      "spotify_id": "5Bj7r4eLyBRuAOBHe1CkXW"
+    },
+    "5M2lELj5rV1XFepMrfz7sT": {
+      "artists": [
+        "Nakama",
+        "ΣP",
+        "Regyn",
+        "ZIMXN"
+      ],
+      "at": "2026-12-15T05:35:09+00:00",
+      "family": "jogada::nakama",
+      "kept_name": "JOGADA - Ultra Slowed",
+      "kept_spotify_id": "3rGJaRVL60oQmqSKNqIcVa",
+      "name": "JOGADA",
+      "spotify_id": "5M2lELj5rV1XFepMrfz7sT"
     },
     "5VfXGwlYLHmHQ2Gnz07MIC": {
       "artists": [
@@ -8144,6 +9907,31 @@
       "kept_spotify_id": "7flhGubJfpkM6YHmWAhGvv",
       "name": "VOY A CRECER - SLOWED",
       "spotify_id": "5b7ayjbj5VFaLe0AffT0YU"
+    },
+    "5faHNtdcirK0obECjwikWS": {
+      "artists": [
+        "QMIIR",
+        "SALIMA CHICA"
+      ],
+      "at": "2026-12-15T05:30:22+00:00",
+      "family": "tiki tiki::qmiir",
+      "kept_name": "TIKI TIKI - Slowed",
+      "kept_spotify_id": "4lXsvpjLhG7YqEehJFqpKV",
+      "name": "TIKI TIKI",
+      "spotify_id": "5faHNtdcirK0obECjwikWS"
+    },
+    "5ijWyC1MypKZpYdpd5f6nG": {
+      "artists": [
+        "Anitor",
+        "HugeBoi",
+        "Vlxnor"
+      ],
+      "at": "2026-12-15T05:29:34+00:00",
+      "family": "kinda homeless funk::anitor",
+      "kept_name": "KINDA HOMELESS FUNK",
+      "kept_spotify_id": "1j2UOBUNoAlG7gvVd9cOEE",
+      "name": "KINDA HOMELESS FUNK - Super Slowed",
+      "spotify_id": "5ijWyC1MypKZpYdpd5f6nG"
     },
     "5lBTxujqRgn3r3Y0ebDNle": {
       "artists": [
@@ -8205,6 +9993,19 @@
       "name": "DEADLOCK - Slowed",
       "spotify_id": "65N2g4YQWCxYfNAyqbzL2i"
     },
+    "68QcoAZ31mcJmRwhQo1GSe": {
+      "artists": [
+        "DJ FKU",
+        "farofinat beats",
+        "Dj Samir"
+      ],
+      "at": "2026-12-15T05:30:48+00:00",
+      "family": "montagem direcao::djfku",
+      "kept_name": "MONTAGEM DIREÇÃO",
+      "kept_spotify_id": "1KuF0vl4lKo1EQNAJIlnZM",
+      "name": "MONTAGEM DIREÇÃO - Slowed",
+      "spotify_id": "68QcoAZ31mcJmRwhQo1GSe"
+    },
     "6DcuCPsLn0LjVZlXZ2LBpF": {
       "artists": [
         "ICEDMANE",
@@ -8216,6 +10017,19 @@
       "kept_spotify_id": "0t6fpvIfm83XOwVNWgN1wF",
       "name": "FUNK TAKA (SLOWED)",
       "spotify_id": "6DcuCPsLn0LjVZlXZ2LBpF"
+    },
+    "6JcR9sfMzwndcEC3Ei77SE": {
+      "artists": [
+        "Pxter",
+        "SPORBLIX",
+        "Anitor"
+      ],
+      "at": "2026-12-15T05:29:45+00:00",
+      "family": "montagem savage::pxter",
+      "kept_name": "MONTAGEM SAVAGE - Super Slowed",
+      "kept_spotify_id": "3HdAht2TJ3o9LYTSSPwOBN",
+      "name": "MONTAGEM SAVAGE",
+      "spotify_id": "6JcR9sfMzwndcEC3Ei77SE"
     },
     "6NMBltmiSxq2OcWhWyi3cc": {
       "artists": [
@@ -8265,6 +10079,19 @@
       "kept_spotify_id": "7IOVHqYnu2nNNkQzrnlmuf",
       "name": "PROS BANDIDO - ULTRA SLOWED",
       "spotify_id": "6jjCBwlpwDPaL3WZa8ZpwK"
+    },
+    "6kamZOSWb8ahxRkrYARPNG": {
+      "artists": [
+        "TWXNY",
+        "Sxilwix",
+        "INNXCENCE"
+      ],
+      "at": "2026-12-15T05:23:49+00:00",
+      "family": "heavenly jumpstyle::twxny",
+      "kept_name": "HEAVENLY JUMPSTYLE",
+      "kept_spotify_id": "6jC36NU3sSAFy5YjUkGGKd",
+      "name": "HEAVENLY JUMPSTYLE",
+      "spotify_id": "6kamZOSWb8ahxRkrYARPNG"
     },
     "6rNyWZDG7vMJZmr3uXG4hr": {
       "artists": [
@@ -8358,6 +10185,17 @@
       "kept_spotify_id": "5ZfBq8qx5dgsoSQS5pA5uF",
       "name": "FUNK MONOCLE",
       "spotify_id": "7gSJvBqhQHk930oLcbrqod"
+    },
+    "7phFq3oGnRLdsOTIC1wqRR": {
+      "artists": [
+        "Flame Runner"
+      ],
+      "at": "2026-12-15T05:30:22+00:00",
+      "family": "chama suave::flamerunner",
+      "kept_name": "Chama Suave - Ultra Slowed",
+      "kept_spotify_id": "53fkwPsUJFpoVFAkWHYqh1",
+      "name": "Chama Suave",
+      "spotify_id": "7phFq3oGnRLdsOTIC1wqRR"
     },
     "7pjRwFOevoURAlBRUtTLDd": {
       "artists": [

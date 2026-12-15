@@ -1,4 +1,4 @@
-# 71 track(s) skipped: another version of the same song was already added (2026-12-14T05:29:49+00:00).
+# 95 track(s) skipped: another version of the same song was already added (2026-12-15T05:36:01+00:00).
 # The FIRST version found wins. To reconsider them, run the workflow
 # with reset = versions (or reset = all to start completely over).
 
@@ -34,6 +34,10 @@ SKIPPED  Raiden, dexdmoon, XENO XID, TRXSHBXY, MC Ombrinho - FUNK TONTO - Slowed
          kept instead: FUNK TONTO
          https://open.spotify.com/track/0hKY32yRflPms7CAizMVdq
 
+SKIPPED  ZMAJOR, Lurk - MUTILATOR (SLOWED)
+         kept instead: MUTILATOR (SUPER SLOWED)
+         https://open.spotify.com/track/0uYxQl1aLEhVBOEoMhF2tT
+
 SKIPPED  h6itam, n7san7os, Mc Menor Do Alvorada - MONTAGEM ALQUIMIA - SLOWED
          kept instead: MONTAGEM ALQUIMIA
          https://open.spotify.com/track/0vmFuEhyHR8SbOhDFq021Y
@@ -41,6 +45,10 @@ SKIPPED  h6itam, n7san7os, Mc Menor Do Alvorada - MONTAGEM ALQUIMIA - SLOWED
 SKIPPED  Zericxxn - Raya - Slowed
          kept instead: Raya
          https://open.spotify.com/track/0z85gew8SrMCbKobMWvSCL
+
+SKIPPED  Pxter, SPORBLIX, Anitor - MONTAGEM SAVAGE - Slowed
+         kept instead: MONTAGEM SAVAGE - Super Slowed
+         https://open.spotify.com/track/11GQ4nEmvnEsw6E2e2rvaq
 
 SKIPPED  LXNGVX, Nakama - DEIXA CAIR - ULTRA SLOWED
          kept instead: DEIXA CAIR
@@ -62,9 +70,25 @@ SKIPPED  tienanh109, HDN, MC K3 - X-COOL!
          kept instead: X-COOL! - Super Slowed
          https://open.spotify.com/track/1RDOhl7dFC3md0RtNytDXD
 
+SKIPPED  cape, MXSTERIXD, Tonzão - MONTAGEM RITMADA
+         kept instead: MONTAGEM RITMADA - Ultra Slowed
+         https://open.spotify.com/track/1RKQqPHZL9peNjXsM1zKUR
+
 SKIPPED  nightfxrce - NA MIRA - Slowed
          kept instead: NA MIRA
          https://open.spotify.com/track/1Y2v3Mm5vvTCHwIH37GSm6
+
+SKIPPED  Irokz, TESOROX, DJ Zarek - RAYELO - Slowed
+         kept instead: RAYELO
+         https://open.spotify.com/track/1YZRMrJED4cCo82Ao35LKg
+
+SKIPPED  bxkq, DJ MIETRA - INSECURITIES - Slowed
+         kept instead: INSECURITIES
+         https://open.spotify.com/track/1bvrZCpIcJQ5NbDmmBSMYx
+
+SKIPPED  NISVANIS, JXXR - FUNK SHENANIGANS - Slowed
+         kept instead: FUNK SHENANIGANS
+         https://open.spotify.com/track/1eLyig3YihFf2Vqvyy5kbH
 
 SKIPPED  Nakama, ΣP, Regyn, ZIMXN - JOGADA - Slowed
          kept instead: JOGADA - Ultra Slowed
@@ -90,9 +114,17 @@ SKIPPED  DJ V12, SXID - FUNK ABNORMAL
          kept instead: FUNK ABNORMAL - SLOWED
          https://open.spotify.com/track/36Ii9D5SBajs7xbUEXVNbX
 
+SKIPPED  Hwungii, DJ VGK1 - VOCE NA MIRA - Slowed
+         kept instead: VOCE NA MIRA - Super Slowed
+         https://open.spotify.com/track/37CaSYZIi8GMTtkvfP2nut
+
 SKIPPED  Dj Samir, DJ David MM, LOLKYE - TAPA TOMA
          kept instead: TAPA TOMA
          https://open.spotify.com/track/3GvbQVBRYHMfUlNzoiAElD
+
+SKIPPED  Dj Samir, Mxng0, Nulteex - MONTAGEM FUJIN - SLOWED
+         kept instead: MONTAGEM FUJIN
+         https://open.spotify.com/track/3Hy4aqXZEfHlj1c9DHSBfY
 
 SKIPPED  sma$her, MC DA$ILVA - BAILA LENTO - Slowed
          kept instead: BAILA LENTO
@@ -102,9 +134,21 @@ SKIPPED  xlout - MONTAGEM ENDLESS - Super Slowed
          kept instead: MONTAGEM ENDLESS
          https://open.spotify.com/track/3Uo0vbvykXMGxzjXvoGTBN
 
+SKIPPED  tienanh109, HDN, MC K3 - X-COOL! - Slowed
+         kept instead: X-COOL! - Super Slowed
+         https://open.spotify.com/track/3Yju0AQsjm06w7Q53xt4Ht
+
+SKIPPED  lirvie, DJ eu4oria, DJ FZ DA ZN, Matra! - MONTAGEM FEARLESS - Ultra Slowed
+         kept instead: MONTAGEM FEARLESS
+         https://open.spotify.com/track/3dnSijuGDhhzzo0FFGptxX
+
 SKIPPED  cape, MXSTERIXD, Tonzão - MONTAGEM RITMADA - Slowed
          kept instead: MONTAGEM RITMADA - Ultra Slowed
          https://open.spotify.com/track/3iDSf2Bfr4Rkf3RUJPDyLb
+
+SKIPPED  nightfxrce - NO RADAR - Slowed
+         kept instead: NO RADAR
+         https://open.spotify.com/track/3nVJ728A5YYXMPhpyGhFEt
 
 SKIPPED  Raiden, TRXSHBXY - FUNK MONOCLE - Slowed
          kept instead: FUNK MONOCLE - Super Slowed
@@ -113,6 +157,10 @@ SKIPPED  Raiden, TRXSHBXY - FUNK MONOCLE - Slowed
 SKIPPED  TSVKI, Dynamiqs. - SOMBRA AZUL - Sped Up
          kept instead: SOMBRA AZUL
          https://open.spotify.com/track/3wXIt2sFGUAmV5IpWu1vuO
+
+SKIPPED  notdjfake, DJ SXD, drexxst - MTG DIABÓLICA - Slowed
+         kept instead: MTG DIABÓLICA
+         https://open.spotify.com/track/41VUZsSkeASHMCE5U3BFBw
 
 SKIPPED  DJ Asul - MEDUSA - Slowed
          kept instead: MEDUSA
@@ -138,9 +186,17 @@ SKIPPED  Dynamiqs., TSVKI - DOWNPOUR FUNK - Slowed
          kept instead: DOWNPOUR FUNK
          https://open.spotify.com/track/4TyrbzmvU0FMpdUOeV7L4k
 
+SKIPPED  yatashi, LLOYDS PH - FUNK POWER - Ultra Slowed
+         kept instead: FUNK POWER - Slowed
+         https://open.spotify.com/track/50q6ojOkbr0IKpDrjoLBX7
+
 SKIPPED  Dj Samir, Nulteex, John Bis.T, RXDXVIL - MONTAGEM ELDER - ULTRA SLOWED
          kept instead: MONTAGEM ELDER - SLOWED
          https://open.spotify.com/track/542GmJnZdihZ4AGNexXokX
+
+SKIPPED  JXNDRO - FUNK LOADING - Slowed
+         kept instead: FUNK LOADING
+         https://open.spotify.com/track/5VfXGwlYLHmHQ2Gnz07MIC
 
 SKIPPED  ICEDMANE, DYSMANE - FUNK SERENO - SLOWED
          kept instead: FUNK SERENO
@@ -154,6 +210,10 @@ SKIPPED  KPHK, KREZUS - VOY A CRECER - SLOWED
          kept instead: VOY A CRECER
          https://open.spotify.com/track/5b7ayjbj5VFaLe0AffT0YU
 
+SKIPPED  ThVinh, yatashi - VAI SEM PARAR - Slowed
+         kept instead: VAI SEM PARAR
+         https://open.spotify.com/track/5lBTxujqRgn3r3Y0ebDNle
+
 SKIPPED  SCHWVFTY - MONTAGEM THRONUS
          kept instead: MONTAGEM THRONUS - Ultra Slowed
          https://open.spotify.com/track/5tujvM6ewXLym0qYO44nLb
@@ -162,9 +222,21 @@ SKIPPED  Anitor, SXMY, YXII, DXRTH - FUNK ECLIPSE
          kept instead: FUNK ECLIPSE
          https://open.spotify.com/track/5uJedwiNqyTq1weRJhM0Up
 
+SKIPPED  SCHWVFTY - MONTAGEM APOLLO - Super Slowed
+         kept instead: MONTAGEM APOLLO - Slowed
+         https://open.spotify.com/track/63TCX78T6nyYXLi0ZGTNSE
+
+SKIPPED  cape, DJ ORBITAL - DEADLOCK - Slowed
+         kept instead: DEADLOCK
+         https://open.spotify.com/track/65N2g4YQWCxYfNAyqbzL2i
+
 SKIPPED  ICEDMANE, DYSMANE - FUNK TAKA (SLOWED)
          kept instead: FUNK TAKA
          https://open.spotify.com/track/6DcuCPsLn0LjVZlXZ2LBpF
+
+SKIPPED  bxkq, AVARU - VAI DESCENDO
+         kept instead: VAI DESCENDO - Slowed
+         https://open.spotify.com/track/6NMBltmiSxq2OcWhWyi3cc
 
 SKIPPED  MarJan, Mxnvra - MONTAGEM DAUNTLESS
          kept instead: MONTAGEM DAUNTLESS - Slowed
@@ -174,17 +246,37 @@ SKIPPED  ZMAJOR, -Prey, zxnc, Scythermane - MTG PRISM (Super Slowed)
          kept instead: MTG PRISM
          https://open.spotify.com/track/6e3kZI8rBJPIScJzCPfs7L
 
+SKIPPED  MATORO - PROS BANDIDO - ULTRA SLOWED
+         kept instead: PROS BANDIDO - SLOWED
+         https://open.spotify.com/track/6jjCBwlpwDPaL3WZa8ZpwK
+
+SKIPPED  WUYS, KIT - MONTAGEM RUNE (Slowed)
+         kept instead: MONTAGEM RUNE
+         https://open.spotify.com/track/6rNyWZDG7vMJZmr3uXG4hr
+
 SKIPPED  TSVKI, Dynamiqs. - SOMBRA AZUL - Nightcore
          kept instead: SOMBRA AZUL
          https://open.spotify.com/track/6yT2DoctJWbWkQ0xAC73IF
+
+SKIPPED  nightfxrce - SEM CONTROLE - Slowed
+         kept instead: SEM CONTROLE
+         https://open.spotify.com/track/74cfBO16aY8GVfy9EfeCgl
 
 SKIPPED  Raiden, TRXSHBXY - FUNK MONOCLE - Ultra Slowed
          kept instead: FUNK MONOCLE - Super Slowed
          https://open.spotify.com/track/7AUlY6COXt9JQ22Sqpae0e
 
+SKIPPED  ICEDMANE, DYSMANE - FUNK BATALLA (SLOWED)
+         kept instead: FUNK BATALLA
+         https://open.spotify.com/track/7K9lHF5w1MMwTd1vkSrBW6
+
 SKIPPED  ZAYLO - MONTAGEM URANIUM - Slowed
          kept instead: MONTAGEM URANIUM
          https://open.spotify.com/track/7N3H0T7EgeflYdKd68lvIV
+
+SKIPPED  bxkq - QUEDATE - Slowed
+         kept instead: QUEDATE
+         https://open.spotify.com/track/7fNsVQn7TYQ78niuGCefK5
 
 SKIPPED  Raiden, TRXSHBXY - FUNK MONOCLE
          kept instead: FUNK MONOCLE - Super Slowed
@@ -194,95 +286,99 @@ SKIPPED  Avenxir, SUNJI - MONTAGEM GUERREIRO
          kept instead: MONTAGEM GUERREIRO - Slowed
          https://open.spotify.com/track/7pjRwFOevoURAlBRUtTLDd
 
-SKIPPED  bxkq, AVARU - VAI DESCENDO
-         kept instead: VAI DESCENDO - Slowed
-         https://open.spotify.com/track/6NMBltmiSxq2OcWhWyi3cc
+SKIPPED  -Prey, ZMAJOR - SUPERSÓNICO (Slowed)
+         kept instead: SUPERSÓNICO
+         https://open.spotify.com/track/1WEdTLnRBREuJGDfc2NL9Z
 
-SKIPPED  ZMAJOR, Lurk - MUTILATOR (SLOWED)
-         kept instead: MUTILATOR (SUPER SLOWED)
-         https://open.spotify.com/track/0uYxQl1aLEhVBOEoMhF2tT
+SKIPPED  SCHWVFTY - MONTAGEM RINGO - Ultra Slowed
+         kept instead: MONTAGEM RINGO
+         https://open.spotify.com/track/0xTqTmhP9yREaOC2guE4VR
 
-SKIPPED  cape, MXSTERIXD, Tonzão - MONTAGEM RITMADA
-         kept instead: MONTAGEM RITMADA - Ultra Slowed
-         https://open.spotify.com/track/1RKQqPHZL9peNjXsM1zKUR
+SKIPPED  MXZI, Dj Samir, DJ Javi26 - MONTAGEM XONADA
+         kept instead: MONTAGEM XONADA
+         https://open.spotify.com/track/2Gs0iF27my40p0dANv2rAg
 
-SKIPPED  Pxter, SPORBLIX, Anitor - MONTAGEM SAVAGE - Slowed
-         kept instead: MONTAGEM SAVAGE - Super Slowed
-         https://open.spotify.com/track/11GQ4nEmvnEsw6E2e2rvaq
+SKIPPED  KVRXD, SEKIMANE, Dj Samir - MONTAGEM PERIGOSA
+         kept instead: MONTAGEM PERIGOSA
+         https://open.spotify.com/track/1GZh8uCYzMfPekyuWgejlB
 
-SKIPPED  Dj Samir, Mxng0, Nulteex - MONTAGEM FUJIN - SLOWED
-         kept instead: MONTAGEM FUJIN
-         https://open.spotify.com/track/3Hy4aqXZEfHlj1c9DHSBfY
+SKIPPED  Dj Samir, ANMANE, Habazane, nulled. - LUNA VEM
+         kept instead: LUNA VEM - Slowed
+         https://open.spotify.com/track/4US0uzr5PYVZ0nltbPelfD
 
-SKIPPED  NISVANIS, JXXR - FUNK SHENANIGANS - Slowed
-         kept instead: FUNK SHENANIGANS
-         https://open.spotify.com/track/1eLyig3YihFf2Vqvyy5kbH
+SKIPPED  ATLXS, DJ FKU - MONTAGEM REBOLA
+         kept instead: MONTAGEM REBOLA
+         https://open.spotify.com/track/0Pc767nHJYSdWvnMjLyC5r
 
-SKIPPED  ICEDMANE, DYSMANE - FUNK BATALLA (SLOWED)
-         kept instead: FUNK BATALLA
-         https://open.spotify.com/track/7K9lHF5w1MMwTd1vkSrBW6
+SKIPPED  QMIIR - SEMPERO - Slowed
+         kept instead: SEMPERO - Slowed
+         https://open.spotify.com/track/54veCY5M8Y9k92idKlJZ44
 
-SKIPPED  lirvie, DJ eu4oria, DJ FZ DA ZN, Matra! - MONTAGEM FEARLESS - Ultra Slowed
-         kept instead: MONTAGEM FEARLESS
-         https://open.spotify.com/track/3dnSijuGDhhzzo0FFGptxX
+SKIPPED  TWXNY, Sxilwix, INNXCENCE - HEAVENLY JUMPSTYLE
+         kept instead: HEAVENLY JUMPSTYLE
+         https://open.spotify.com/track/6kamZOSWb8ahxRkrYARPNG
 
-SKIPPED  WUYS, KIT - MONTAGEM RUNE (Slowed)
-         kept instead: MONTAGEM RUNE
-         https://open.spotify.com/track/6rNyWZDG7vMJZmr3uXG4hr
+SKIPPED  Anitor - VAI PESANDO
+         kept instead: VAI PESANDO - SLOWED
+         https://open.spotify.com/track/23QykKm0oBLFclWWiAEkhh
 
-SKIPPED  yatashi, LLOYDS PH - FUNK POWER - Ultra Slowed
-         kept instead: FUNK POWER - Slowed
-         https://open.spotify.com/track/50q6ojOkbr0IKpDrjoLBX7
-
-SKIPPED  bxkq - QUEDATE - Slowed
-         kept instead: QUEDATE
-         https://open.spotify.com/track/7fNsVQn7TYQ78niuGCefK5
-
-SKIPPED  bxkq, DJ MIETRA - INSECURITIES - Slowed
-         kept instead: INSECURITIES
-         https://open.spotify.com/track/1bvrZCpIcJQ5NbDmmBSMYx
-
-SKIPPED  SCHWVFTY - MONTAGEM APOLLO - Super Slowed
-         kept instead: MONTAGEM APOLLO - Slowed
-         https://open.spotify.com/track/63TCX78T6nyYXLi0ZGTNSE
-
-SKIPPED  ThVinh, yatashi - VAI SEM PARAR - Slowed
-         kept instead: VAI SEM PARAR
-         https://open.spotify.com/track/5lBTxujqRgn3r3Y0ebDNle
-
-SKIPPED  MATORO - PROS BANDIDO - ULTRA SLOWED
-         kept instead: PROS BANDIDO - SLOWED
-         https://open.spotify.com/track/6jjCBwlpwDPaL3WZa8ZpwK
-
-SKIPPED  JXNDRO - FUNK LOADING - Slowed
-         kept instead: FUNK LOADING
-         https://open.spotify.com/track/5VfXGwlYLHmHQ2Gnz07MIC
-
-SKIPPED  cape, DJ ORBITAL - DEADLOCK - Slowed
-         kept instead: DEADLOCK
-         https://open.spotify.com/track/65N2g4YQWCxYfNAyqbzL2i
-
-SKIPPED  nightfxrce - NO RADAR - Slowed
-         kept instead: NO RADAR
-         https://open.spotify.com/track/3nVJ728A5YYXMPhpyGhFEt
-
-SKIPPED  nightfxrce - SEM CONTROLE - Slowed
-         kept instead: SEM CONTROLE
-         https://open.spotify.com/track/74cfBO16aY8GVfy9EfeCgl
-
-SKIPPED  Hwungii, DJ VGK1 - VOCE NA MIRA - Slowed
-         kept instead: VOCE NA MIRA - Super Slowed
-         https://open.spotify.com/track/37CaSYZIi8GMTtkvfP2nut
-
-SKIPPED  Irokz, TESOROX, DJ Zarek - RAYELO - Slowed
+SKIPPED  Irokz, TESOROX, DJ Zarek - RAYELO - Sped Up
          kept instead: RAYELO
-         https://open.spotify.com/track/1YZRMrJED4cCo82Ao35LKg
+         https://open.spotify.com/track/2p6y5Uyyygj7FRwPL9vPnH
 
-SKIPPED  notdjfake, DJ SXD, drexxst - MTG DIABÓLICA - Slowed
-         kept instead: MTG DIABÓLICA
-         https://open.spotify.com/track/41VUZsSkeASHMCE5U3BFBw
+SKIPPED  AKXNESHIVA, Avenxir, HamiBeats - MONTAGEM UNKNOWN
+         kept instead: MONTAGEM UNKNOWN - Slowed
+         https://open.spotify.com/track/1RgthvloLMYL8A9xf478RZ
 
-SKIPPED  tienanh109, HDN, MC K3 - X-COOL! - Slowed
-         kept instead: X-COOL! - Super Slowed
-         https://open.spotify.com/track/3Yju0AQsjm06w7Q53xt4Ht
+SKIPPED  iNyix - BACHI CORAZON (Ultra Slowed)
+         kept instead: BACHI CORAZON
+         https://open.spotify.com/track/2RYceSFkjYSjG81ghvr6Vu
+
+SKIPPED  DJ FKU - MONTAGEM ECLIPSE
+         kept instead: MONTAGEM ECLIPSE - Slowed
+         https://open.spotify.com/track/45u8UpBqkFm94tEuMi28KP
+
+SKIPPED  Anitor, HugeBoi, Vlxnor - KINDA HOMELESS FUNK - Super Slowed
+         kept instead: KINDA HOMELESS FUNK
+         https://open.spotify.com/track/5ijWyC1MypKZpYdpd5f6nG
+
+SKIPPED  Hwungii, DJ VGK1 - VOCE NA MIRA
+         kept instead: VOCE NA MIRA - Super Slowed
+         https://open.spotify.com/track/1iY8AsoJewePqPurGncPyi
+
+SKIPPED  Pxter, SPORBLIX, Anitor - MONTAGEM SAVAGE
+         kept instead: MONTAGEM SAVAGE - Super Slowed
+         https://open.spotify.com/track/6JcR9sfMzwndcEC3Ei77SE
+
+SKIPPED  QMIIR, SALIMA CHICA - TIKI TIKI
+         kept instead: TIKI TIKI - Slowed
+         https://open.spotify.com/track/5faHNtdcirK0obECjwikWS
+
+SKIPPED  Dj Samir, Nulteex, John Bis.T, RXDXVIL - MONTAGEM ELDER
+         kept instead: MONTAGEM ELDER - SLOWED
+         https://open.spotify.com/track/5Bj7r4eLyBRuAOBHe1CkXW
+
+SKIPPED  Flame Runner - Chama Suave
+         kept instead: Chama Suave - Ultra Slowed
+         https://open.spotify.com/track/7phFq3oGnRLdsOTIC1wqRR
+
+SKIPPED  DJ FKU, farofinat beats, Dj Samir - MONTAGEM DIREÇÃO - Slowed
+         kept instead: MONTAGEM DIREÇÃO
+         https://open.spotify.com/track/68QcoAZ31mcJmRwhQo1GSe
+
+SKIPPED  ICEDMANE, DYSMANE - FUNK CRIMINAL
+         kept instead: FUNK CRIMINAL - SLOWED
+         https://open.spotify.com/track/19e98JuvuIOhSRYEbRhOA6
+
+SKIPPED  SPORBLIX, Pxter, Anitor, HugeBoi - FUNK BAKA - SLOWED
+         kept instead: FUNK BAKA
+         https://open.spotify.com/track/37Fz5el5bW6g6MxeMs30Jb
+
+SKIPPED  Paizo, DJ LXILL, DJ FallThox - MONTAGEM DOMER
+         kept instead: MONTAGEM DOMER - Super Slowed
+         https://open.spotify.com/track/3GyISaONiZVAbc7HWOJZuT
+
+SKIPPED  Nakama, ΣP, Regyn, ZIMXN - JOGADA
+         kept instead: JOGADA - Ultra Slowed
+         https://open.spotify.com/track/5M2lELj5rV1XFepMrfz7sT
 
