@@ -161,22 +161,22 @@
     "accounts": {
       "0": {
         "exhausted": false,
-        "inserts": 93,
-        "units": 4660
+        "inserts": 1,
+        "units": 61
       }
     },
-    "date": "2026-12-14",
-    "inserts": 93,
+    "date": "2026-12-15",
+    "inserts": 1,
     "keys": {
-      "0": 224
+      "0": 1
     },
-    "searches": 1,
-    "units_used": 4884
+    "searches": 0,
+    "units_used": 62
   },
   "skipped": {},
   "spotify": {
     "manual": {},
-    "manual_cleared_at": "2026-12-15T05:35:33+00:00"
+    "manual_cleared_at": "2026-12-16T03:47:03+00:00"
   },
   "stats": {
     "methods": {
@@ -261,8 +261,8 @@
         "won": 0
       },
       "STRICT": {
-        "tried": 552,
-        "won": 314
+        "tried": 553,
+        "won": 315
       },
       "SUFFIX": {
         "tried": 30,
@@ -293,8 +293,8 @@
         "won": 0
       }
     },
-    "runs": 7,
-    "total_added": 555
+    "runs": 8,
+    "total_added": 556
   },
   "synced": {
     "00CwU1aFGMxTA32HB02Ydj": {
@@ -7491,6 +7491,22 @@
       "youtube_added": true,
       "youtube_video_id": "hEJ8F93d2cE"
     },
+    "6hB1WEA5bb04qGxkNXEQKQ": {
+      "added_at": "2026-12-16T03:47:03+00:00",
+      "artists": [
+        "WUYS",
+        "KIT",
+        "KVLTX"
+      ],
+      "family": "montagem lunara::wuys",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "MONTAGEM LUNARA (Slowed)",
+      "spotify_added": true,
+      "spotify_id": "6hB1WEA5bb04qGxkNXEQKQ",
+      "youtube_added": true,
+      "youtube_video_id": "fL-2AkoX2eI"
+    },
     "6iXin9PEJj5rbEy847GrNI": {
       "added_at": "2026-12-13T05:03:08+00:00",
       "artists": [
@@ -9038,7 +9054,7 @@
       "tries": 1
     }
   },
-  "updated_at": "2026-12-15T05:36:01+00:00",
+  "updated_at": "2026-12-16T03:47:31+00:00",
   "version": 1,
   "version_duplicates": {
     "00Cp8KiC8Y6chEQN87jTxz": {
