@@ -161,22 +161,22 @@
     "accounts": {
       "0": {
         "exhausted": false,
-        "inserts": 1,
-        "units": 72
+        "inserts": 2,
+        "units": 133
       }
     },
     "date": "2026-12-17",
-    "inserts": 1,
+    "inserts": 2,
     "keys": {
-      "0": 1
+      "0": 2
     },
     "searches": 0,
-    "units_used": 73
+    "units_used": 135
   },
   "skipped": {},
   "spotify": {
     "manual": {},
-    "manual_cleared_at": "2026-12-17T08:30:37+00:00"
+    "manual_cleared_at": "2026-12-17T23:40:37+00:00"
   },
   "stats": {
     "methods": {
@@ -213,7 +213,7 @@
         "won": 0
       },
       "DETAIL": {
-        "tried": 230,
+        "tried": 231,
         "won": 0
       },
       "DUR+VER": {
@@ -237,12 +237,12 @@
         "won": 1
       },
       "LOOSE": {
-        "tried": 243,
+        "tried": 244,
         "won": 13
       },
       "REVERSED": {
-        "tried": 230,
-        "won": 168
+        "tried": 231,
+        "won": 169
       },
       "SHORT": {
         "tried": 3,
@@ -261,7 +261,7 @@
         "won": 0
       },
       "STRICT": {
-        "tried": 554,
+        "tried": 555,
         "won": 315
       },
       "SUFFIX": {
@@ -293,8 +293,8 @@
         "won": 0
       }
     },
-    "runs": 12,
-    "total_added": 557
+    "runs": 13,
+    "total_added": 558
   },
   "synced": {
     "00CwU1aFGMxTA32HB02Ydj": {
@@ -3022,6 +3022,21 @@
       "spotify_id": "2J0Nuqw3GbSPRRrTO7P6V8",
       "youtube_added": true,
       "youtube_video_id": "miB6ZtDp8Jk"
+    },
+    "2MSj7Gd561Ja8Bb6tumTAk": {
+      "added_at": "2026-12-17T23:40:37+00:00",
+      "artists": [
+        "wither",
+        "zhyar"
+      ],
+      "family": "imitadora funk::wither",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "IMITADORA FUNK - Slowed",
+      "spotify_added": true,
+      "spotify_id": "2MSj7Gd561Ja8Bb6tumTAk",
+      "youtube_added": true,
+      "youtube_video_id": "Z3y38NTWdyY"
     },
     "2MTkSMlBH0xMAcrrDb1iTM": {
       "added_at": "2026-12-15T05:32:04+00:00",
@@ -9070,7 +9085,7 @@
       "tries": 1
     }
   },
-  "updated_at": "2026-12-17T19:02:30+00:00",
+  "updated_at": "2026-12-17T23:41:05+00:00",
   "version": 1,
   "version_duplicates": {
     "00Cp8KiC8Y6chEQN87jTxz": {
