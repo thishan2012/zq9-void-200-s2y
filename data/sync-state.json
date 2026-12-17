@@ -161,20 +161,22 @@
     "accounts": {
       "0": {
         "exhausted": false,
-        "inserts": 0,
-        "units": 22
+        "inserts": 1,
+        "units": 61
       }
     },
-    "date": "2026-12-16",
-    "inserts": 0,
-    "keys": {},
+    "date": "2026-12-17",
+    "inserts": 1,
+    "keys": {
+      "0": 1
+    },
     "searches": 0,
-    "units_used": 22
+    "units_used": 62
   },
   "skipped": {},
   "spotify": {
     "manual": {},
-    "manual_cleared_at": "2026-12-16T03:47:03+00:00"
+    "manual_cleared_at": "2026-12-17T08:30:37+00:00"
   },
   "stats": {
     "methods": {
@@ -211,7 +213,7 @@
         "won": 0
       },
       "DETAIL": {
-        "tried": 229,
+        "tried": 230,
         "won": 0
       },
       "DUR+VER": {
@@ -235,12 +237,12 @@
         "won": 1
       },
       "LOOSE": {
-        "tried": 242,
+        "tried": 243,
         "won": 13
       },
       "REVERSED": {
-        "tried": 229,
-        "won": 167
+        "tried": 230,
+        "won": 168
       },
       "SHORT": {
         "tried": 3,
@@ -259,7 +261,7 @@
         "won": 0
       },
       "STRICT": {
-        "tried": 553,
+        "tried": 554,
         "won": 315
       },
       "SUFFIX": {
@@ -291,8 +293,8 @@
         "won": 0
       }
     },
-    "runs": 10,
-    "total_added": 556
+    "runs": 11,
+    "total_added": 557
   },
   "synced": {
     "00CwU1aFGMxTA32HB02Ydj": {
@@ -1869,6 +1871,22 @@
       "spotify_id": "1NG4IlSQPllPIUpXIQ0UxV",
       "youtube_added": true,
       "youtube_video_id": "So9lHp-6iew"
+    },
+    "1NIqwRT53k4Ph9sXnXfiFM": {
+      "added_at": "2026-12-17T08:30:37+00:00",
+      "artists": [
+        "ASTXR",
+        "h3mnyy",
+        "MC ETERNA"
+      ],
+      "family": "turan tekk::astxr",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "TURAN TEKK",
+      "spotify_added": true,
+      "spotify_id": "1NIqwRT53k4Ph9sXnXfiFM",
+      "youtube_added": true,
+      "youtube_video_id": "gzyvwxR7GyE"
     },
     "1NOm51Hjetzn9WmlWlTaCv": {
       "added_at": "2026-11-11T21:30:38+00:00",
@@ -9052,7 +9070,7 @@
       "tries": 1
     }
   },
-  "updated_at": "2026-12-17T01:26:14+00:00",
+  "updated_at": "2026-12-17T08:31:05+00:00",
   "version": 1,
   "version_duplicates": {
     "00Cp8KiC8Y6chEQN87jTxz": {
