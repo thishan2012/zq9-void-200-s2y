@@ -161,20 +161,22 @@
     "accounts": {
       "0": {
         "exhausted": false,
-        "inserts": 0,
-        "units": 11
+        "inserts": 2,
+        "units": 122
       }
     },
     "date": "2026-12-18",
-    "inserts": 0,
-    "keys": {},
+    "inserts": 2,
+    "keys": {
+      "0": 2
+    },
     "searches": 0,
-    "units_used": 11
+    "units_used": 124
   },
   "skipped": {},
   "spotify": {
     "manual": {},
-    "manual_cleared_at": "2026-12-17T23:40:37+00:00"
+    "manual_cleared_at": "2026-12-18T15:24:31+00:00"
   },
   "stats": {
     "methods": {
@@ -211,7 +213,7 @@
         "won": 0
       },
       "DETAIL": {
-        "tried": 231,
+        "tried": 233,
         "won": 0
       },
       "DUR+VER": {
@@ -235,12 +237,12 @@
         "won": 1
       },
       "LOOSE": {
-        "tried": 244,
+        "tried": 246,
         "won": 13
       },
       "REVERSED": {
-        "tried": 231,
-        "won": 169
+        "tried": 233,
+        "won": 171
       },
       "SHORT": {
         "tried": 3,
@@ -259,7 +261,7 @@
         "won": 0
       },
       "STRICT": {
-        "tried": 555,
+        "tried": 557,
         "won": 315
       },
       "SUFFIX": {
@@ -291,8 +293,8 @@
         "won": 0
       }
     },
-    "runs": 14,
-    "total_added": 558
+    "runs": 15,
+    "total_added": 560
   },
   "synced": {
     "00CwU1aFGMxTA32HB02Ydj": {
@@ -6342,6 +6344,22 @@
       "youtube_added": true,
       "youtube_video_id": "sSKPZUQgsbQ"
     },
+    "5Yj6toekvJ8X2viwlsn6Ul": {
+      "added_at": "2026-12-18T15:24:15+00:00",
+      "artists": [
+        "SPORBLIX",
+        "Pxter",
+        "Anitor"
+      ],
+      "family": "savage tekk::sporblix",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "SAVAGE TEKK - SLOWED",
+      "spotify_added": true,
+      "spotify_id": "5Yj6toekvJ8X2viwlsn6Ul",
+      "youtube_added": true,
+      "youtube_video_id": "IKXGyqOixAk"
+    },
     "5YwGFsIiI2s89ZDn5n35B4": {
       "added_at": "2026-12-13T05:21:15+00:00",
       "artists": [
@@ -8571,6 +8589,20 @@
       "youtube_added": true,
       "youtube_video_id": "D--3GefWJVE"
     },
+    "7qnjDKNPIVlcWO2Q8IHk6f": {
+      "added_at": "2026-12-18T15:24:31+00:00",
+      "artists": [
+        "bxkq"
+      ],
+      "family": "mi luz::bxkq",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "MI LUZ - Slowed",
+      "spotify_added": true,
+      "spotify_id": "7qnjDKNPIVlcWO2Q8IHk6f",
+      "youtube_added": true,
+      "youtube_video_id": "a1YwkyCtkno"
+    },
     "7rpoiOP2CMNFAk6zngJr7G": {
       "added_at": "2026-12-14T05:14:07+00:00",
       "artists": [
@@ -9083,7 +9115,7 @@
       "tries": 1
     }
   },
-  "updated_at": "2026-12-18T08:19:58+00:00",
+  "updated_at": "2026-12-18T15:25:09+00:00",
   "version": 1,
   "version_duplicates": {
     "00Cp8KiC8Y6chEQN87jTxz": {
