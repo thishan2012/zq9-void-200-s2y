@@ -162,7 +162,7 @@
       "0": {
         "exhausted": false,
         "inserts": 2,
-        "units": 146
+        "units": 158
       }
     },
     "date": "2026-12-18",
@@ -171,7 +171,7 @@
       "0": 2
     },
     "searches": 0,
-    "units_used": 148
+    "units_used": 160
   },
   "skipped": {},
   "spotify": {
@@ -293,7 +293,7 @@
         "won": 0
       }
     },
-    "runs": 17,
+    "runs": 18,
     "total_added": 560
   },
   "synced": {
@@ -9115,7 +9115,7 @@
       "tries": 1
     }
   },
-  "updated_at": "2026-12-18T23:44:18+00:00",
+  "updated_at": "2026-12-19T07:57:50+00:00",
   "version": 1,
   "version_duplicates": {
     "00Cp8KiC8Y6chEQN87jTxz": {
@@ -9923,6 +9923,18 @@
       "kept_spotify_id": "2MzMxS2bByjQdbxt4tmkzI",
       "name": "MONTAGEM ELDER",
       "spotify_id": "5Bj7r4eLyBRuAOBHe1CkXW"
+    },
+    "5DlcdIladcSlKCD6DRYlgx": {
+      "artists": [
+        "wither",
+        "zhyar"
+      ],
+      "at": "2026-12-19T07:57:50+00:00",
+      "family": "imitadora funk::wither",
+      "kept_name": "IMITADORA FUNK - Slowed",
+      "kept_spotify_id": "2MSj7Gd561Ja8Bb6tumTAk",
+      "name": "IMITADORA FUNK - Super Slowed",
+      "spotify_id": "5DlcdIladcSlKCD6DRYlgx"
     },
     "5M2lELj5rV1XFepMrfz7sT": {
       "artists": [

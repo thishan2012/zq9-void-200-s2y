@@ -1,4 +1,4 @@
-# 95 track(s) skipped: another version of the same song was already added (2026-12-18T23:44:18+00:00).
+# 96 track(s) skipped: another version of the same song was already added (2026-12-19T07:57:50+00:00).
 # The FIRST version found wins. To reconsider them, run the workflow
 # with reset = versions (or reset = all to start completely over).
 
@@ -381,4 +381,8 @@ SKIPPED  Flame Runner - Chama Suave
 SKIPPED  Avenxir, SUNJI - MONTAGEM GUERREIRO
          kept instead: MONTAGEM GUERREIRO - Slowed
          https://open.spotify.com/track/7pjRwFOevoURAlBRUtTLDd
+
+SKIPPED  wither, zhyar - IMITADORA FUNK - Super Slowed
+         kept instead: IMITADORA FUNK - Slowed
+         https://open.spotify.com/track/5DlcdIladcSlKCD6DRYlgx
 
