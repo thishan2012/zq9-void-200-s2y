@@ -161,20 +161,22 @@
     "accounts": {
       "0": {
         "exhausted": false,
-        "inserts": 0,
-        "units": 24
+        "inserts": 1,
+        "units": 86
       }
     },
     "date": "2026-12-19",
-    "inserts": 0,
-    "keys": {},
+    "inserts": 1,
+    "keys": {
+      "0": 1
+    },
     "searches": 0,
-    "units_used": 24
+    "units_used": 87
   },
   "skipped": {},
   "spotify": {
     "manual": {},
-    "manual_cleared_at": "2026-12-18T15:24:31+00:00"
+    "manual_cleared_at": "2026-12-19T23:05:44+00:00"
   },
   "stats": {
     "methods": {
@@ -259,8 +261,8 @@
         "won": 0
       },
       "STRICT": {
-        "tried": 557,
-        "won": 315
+        "tried": 558,
+        "won": 316
       },
       "SUFFIX": {
         "tried": 30,
@@ -291,8 +293,8 @@
         "won": 0
       }
     },
-    "runs": 20,
-    "total_added": 560
+    "runs": 21,
+    "total_added": 561
   },
   "synced": {
     "00CwU1aFGMxTA32HB02Ydj": {
@@ -2991,6 +2993,20 @@
       "spotify_id": "2IbJU1PqLTdo4G75RVrupH",
       "youtube_added": true,
       "youtube_video_id": "_Jqrg9IFiN0"
+    },
+    "2Il4x0vFILFLPd12S54jsZ": {
+      "added_at": "2026-12-19T23:05:44+00:00",
+      "artists": [
+        "vareyne"
+      ],
+      "family": "serpente::vareyne",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "SERPENTE - Slowed",
+      "spotify_added": true,
+      "spotify_id": "2Il4x0vFILFLPd12S54jsZ",
+      "youtube_added": true,
+      "youtube_video_id": "s80xrponlpk"
     },
     "2ItMwWfldauqUdPKFgs4Yd": {
       "added_at": "2026-12-13T04:54:47+00:00",
@@ -9113,7 +9129,7 @@
       "tries": 1
     }
   },
-  "updated_at": "2026-12-19T18:34:13+00:00",
+  "updated_at": "2026-12-19T23:06:12+00:00",
   "version": 1,
   "version_duplicates": {
     "00Cp8KiC8Y6chEQN87jTxz": {
