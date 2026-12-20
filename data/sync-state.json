@@ -8,7 +8,7 @@
       "duration_s": 68,
       "methods": 22,
       "name": "STRUCT - Tiktok Version",
-      "seen_at": "2026-12-13T04:52:18+00:00",
+      "seen_at": "2026-12-20T08:14:13+00:00",
       "spotify_id": "0fBEsqcT3oMfhEGtJxEZxK",
       "title": "STRUCT - Super Slowed (Tiktok Version) - UdieNnx",
       "video_id": "bSF3LraB9HM"
@@ -75,28 +75,28 @@
         "MUSICROLE",
         "CRYSTALBOY"
       ],
-      "channel": "NOT YOUR FUNK",
-      "duration_s": 31,
+      "channel": "DJ RAYO MUSIC - Topic",
+      "duration_s": 138,
       "methods": 25,
       "name": "OYASA - Slowed",
-      "seen_at": "2026-12-13T05:04:50+00:00",
+      "seen_at": "2026-12-20T08:14:15+00:00",
       "spotify_id": "48QWXzmXQnSCT4M4DmRiKz",
-      "title": "OYASA (Slowed) · DJ RAYO MUSIC · MUSICROLE · CRYSTALBOY #funk #phonk",
-      "video_id": "hcNBWaoelUk"
+      "title": "OYASA (Slowed)",
+      "video_id": "63VmhncNksk"
     },
     "4y6hoCA69ITBivTSSesRVP": {
       "artists": [
         "DJ V12",
         "SXID"
       ],
-      "channel": "Rubix Records",
-      "duration_s": 66,
+      "channel": "DJ V12 - Topic",
+      "duration_s": 84,
       "methods": 23,
       "name": "CORTISOL BAIXO",
-      "seen_at": "2026-12-13T05:14:36+00:00",
+      "seen_at": "2026-12-20T08:14:17+00:00",
       "spotify_id": "4y6hoCA69ITBivTSSesRVP",
-      "title": "CORTISOL BAIXO (Slowed) - DJ V12",
-      "video_id": "F_Cf6Nlrnsk"
+      "title": "CORTISOL BAIXO (ULTRA SLOWED)",
+      "video_id": "7WD0iPjvQOA"
     },
     "5crVDuVxDIj8L7hExV8qHF": {
       "artists": [
@@ -118,14 +118,14 @@
       "artists": [
         "JXNDRO"
       ],
-      "channel": "Rubix Records",
-      "duration_s": 81,
+      "channel": "JXNDRO - Topic",
+      "duration_s": 97,
       "methods": 21,
       "name": "FUNK TABOM",
-      "seen_at": "2026-12-13T05:02:27+00:00",
+      "seen_at": "2026-12-20T08:14:15+00:00",
       "spotify_id": "6O1Ij6gQFtcAV05sgYg4z0",
-      "title": "FUNK TABOM (Slowed) - JXNDRO",
-      "video_id": "8i76xoQ9dEo"
+      "title": "FUNK TABOM (Extremely Slowed)",
+      "video_id": "IcooVzFYnQ4"
     },
     "7xEI8DdQZlbcLlg8vdZoYS": {
       "artists": [
@@ -161,17 +161,17 @@
     "accounts": {
       "0": {
         "exhausted": false,
-        "inserts": 1,
-        "units": 86
+        "inserts": 0,
+        "units": 12
       }
     },
-    "date": "2026-12-19",
-    "inserts": 1,
+    "date": "2026-12-20",
+    "inserts": 0,
     "keys": {
       "0": 1
     },
     "searches": 0,
-    "units_used": 87
+    "units_used": 13
   },
   "skipped": {},
   "spotify": {
@@ -181,27 +181,27 @@
   "stats": {
     "methods": {
       "ALBUM": {
-        "tried": 11,
+        "tried": 15,
         "won": 0
       },
       "ARTISTLESS": {
-        "tried": 12,
+        "tried": 16,
         "won": 1
       },
       "ARTISTS": {
-        "tried": 8,
+        "tried": 10,
         "won": 1
       },
       "BROKEN": {
-        "tried": 11,
+        "tried": 15,
         "won": 0
       },
       "CHANNEL": {
-        "tried": 48,
+        "tried": 52,
         "won": 15
       },
       "CLEANARTIST": {
-        "tried": 11,
+        "tried": 15,
         "won": 0
       },
       "COUNTRY": {
@@ -209,27 +209,27 @@
         "won": 0
       },
       "DESCTEXT": {
-        "tried": 11,
+        "tried": 15,
         "won": 0
       },
       "DETAIL": {
-        "tried": 233,
+        "tried": 237,
         "won": 0
       },
       "DUR+VER": {
-        "tried": 11,
+        "tried": 15,
         "won": 0
       },
       "DURATION": {
-        "tried": 1,
+        "tried": 2,
         "won": 0
       },
       "EXACT": {
-        "tried": 11,
+        "tried": 15,
         "won": 0
       },
       "FIELD": {
-        "tried": 11,
+        "tried": 15,
         "won": 0
       },
       "LINKED": {
@@ -237,63 +237,63 @@
         "won": 1
       },
       "LOOSE": {
-        "tried": 246,
+        "tried": 250,
         "won": 13
       },
       "REVERSED": {
-        "tried": 233,
+        "tried": 237,
         "won": 171
       },
       "SHORT": {
-        "tried": 3,
+        "tried": 4,
         "won": 0
       },
       "SINGLE": {
-        "tried": 41,
+        "tried": 43,
         "won": 14
       },
       "SLOWED": {
-        "tried": 3,
+        "tried": 4,
         "won": 0
       },
       "SONGTAG": {
-        "tried": 11,
+        "tried": 15,
         "won": 0
       },
       "STRICT": {
-        "tried": 558,
+        "tried": 562,
         "won": 316
       },
       "SUFFIX": {
-        "tried": 30,
+        "tried": 34,
         "won": 17
       },
       "TITLEONLY": {
-        "tried": 11,
+        "tried": 15,
         "won": 0
       },
       "TOPIC": {
-        "tried": 33,
+        "tried": 37,
         "won": 3
       },
       "TOPRESULT": {
-        "tried": 11,
+        "tried": 15,
         "won": 0
       },
       "UPLOADER": {
-        "tried": 11,
+        "tried": 15,
         "won": 0
       },
       "VARIANTS": {
-        "tried": 11,
+        "tried": 15,
         "won": 0
       },
       "WORDSET": {
-        "tried": 11,
+        "tried": 15,
         "won": 0
       }
     },
-    "runs": 21,
+    "runs": 22,
     "total_added": 561
   },
   "synced": {
@@ -1152,7 +1152,7 @@
       "youtube_video_id": "zFBLz98EI6g"
     },
     "0fBEsqcT3oMfhEGtJxEZxK": {
-      "added_at": "2026-12-13T04:52:18+00:00",
+      "added_at": "2026-12-20T08:14:13+00:00",
       "artists": [
         "UdieNnx"
       ],
@@ -4847,7 +4847,7 @@
       "youtube_video_id": "LofT3y9Ku8E"
     },
     "48QWXzmXQnSCT4M4DmRiKz": {
-      "added_at": "2026-12-13T05:04:55+00:00",
+      "added_at": "2026-12-20T08:14:15+00:00",
       "artists": [
         "DJ RAYO MUSIC",
         "MUSICROLE",
@@ -5725,7 +5725,7 @@
       "youtube_video_id": "ftkwmGQrW00"
     },
     "4y6hoCA69ITBivTSSesRVP": {
-      "added_at": "2026-12-13T05:14:41+00:00",
+      "added_at": "2026-12-20T08:14:17+00:00",
       "artists": [
         "DJ V12",
         "SXID"
@@ -7311,7 +7311,7 @@
       "youtube_video_id": "fAGx3OJaDLs"
     },
     "6O1Ij6gQFtcAV05sgYg4z0": {
-      "added_at": "2026-12-13T05:02:32+00:00",
+      "added_at": "2026-12-20T08:14:15+00:00",
       "artists": [
         "JXNDRO"
       ],
@@ -8814,7 +8814,7 @@
       "artists": [
         "UdieNnx"
       ],
-      "last_try": "2026-12-13T04:52:18+00:00",
+      "last_try": "2026-12-20T08:14:13+00:00",
       "name": "STRUCT - Tiktok Version",
       "spotify_id": "0fBEsqcT3oMfhEGtJxEZxK",
       "tried_methods": [
@@ -8841,7 +8841,7 @@
         "ALBUM",
         "TOPRESULT"
       ],
-      "tries": 2
+      "tries": 3
     },
     "1BWVADC4sg6jXpnO2Le2SU": {
       "artists": [
@@ -8958,7 +8958,7 @@
         "MUSICROLE",
         "CRYSTALBOY"
       ],
-      "last_try": "2026-12-13T05:04:50+00:00",
+      "last_try": "2026-12-20T08:14:15+00:00",
       "name": "OYASA - Slowed",
       "spotify_id": "48QWXzmXQnSCT4M4DmRiKz",
       "tried_methods": [
@@ -8988,14 +8988,14 @@
         "ALBUM",
         "TOPRESULT"
       ],
-      "tries": 1
+      "tries": 2
     },
     "4y6hoCA69ITBivTSSesRVP": {
       "artists": [
         "DJ V12",
         "SXID"
       ],
-      "last_try": "2026-12-13T05:14:36+00:00",
+      "last_try": "2026-12-20T08:14:17+00:00",
       "name": "CORTISOL BAIXO",
       "spotify_id": "4y6hoCA69ITBivTSSesRVP",
       "tried_methods": [
@@ -9023,7 +9023,7 @@
         "ALBUM",
         "TOPRESULT"
       ],
-      "tries": 1
+      "tries": 2
     },
     "5crVDuVxDIj8L7hExV8qHF": {
       "artists": [
@@ -9066,7 +9066,7 @@
       "artists": [
         "JXNDRO"
       ],
-      "last_try": "2026-12-13T05:02:27+00:00",
+      "last_try": "2026-12-20T08:14:15+00:00",
       "name": "FUNK TABOM",
       "spotify_id": "6O1Ij6gQFtcAV05sgYg4z0",
       "tried_methods": [
@@ -9092,7 +9092,7 @@
         "ALBUM",
         "TOPRESULT"
       ],
-      "tries": 1
+      "tries": 2
     },
     "7xEI8DdQZlbcLlg8vdZoYS": {
       "artists": [
@@ -9129,7 +9129,7 @@
       "tries": 1
     }
   },
-  "updated_at": "2026-12-19T23:06:12+00:00",
+  "updated_at": "2026-12-20T08:14:45+00:00",
   "version": 1,
   "version_duplicates": {
     "00Cp8KiC8Y6chEQN87jTxz": {
