@@ -19,14 +19,14 @@
         "Pxter",
         "Anitor"
       ],
-      "channel": "SPORBLIX - Topic",
-      "duration_s": 145,
+      "channel": "Anitor",
+      "duration_s": 126,
       "methods": 24,
       "name": "K.wav - Slowed + Reverb",
-      "seen_at": "2026-12-13T08:56:27+00:00",
+      "seen_at": "2026-12-20T14:41:06+00:00",
       "spotify_id": "1BWVADC4sg6jXpnO2Le2SU",
-      "title": "K.wav - Super Slowed + Reverb",
-      "video_id": "5UUs2urigj8"
+      "title": "SPORBLIX, Pxter, Anitor - K.wav - Slowed + Reverb (Visualizer)",
+      "video_id": "BR6TMcz61D0"
     },
     "1S4P8PTYh4GbSMwlGsBlfi": {
       "artists": [
@@ -109,7 +109,7 @@
       "duration_s": 109,
       "methods": 23,
       "name": "YALA FUNK",
-      "seen_at": "2026-12-13T08:37:23+00:00",
+      "seen_at": "2026-12-20T14:41:03+00:00",
       "spotify_id": "5crVDuVxDIj8L7hExV8qHF",
       "title": "QMIIR,DJ Zarek,Irokz,KINGXND ~ YALA FUNK",
       "video_id": "AMjKmAz06qQ"
@@ -135,7 +135,7 @@
       "duration_s": 146,
       "methods": 23,
       "name": "DELINCUENTE",
-      "seen_at": "2026-12-13T08:50:30+00:00",
+      "seen_at": "2026-12-20T14:41:03+00:00",
       "spotify_id": "7xEI8DdQZlbcLlg8vdZoYS",
       "title": "Kverz — DELINCUENTE (Brazilian Funk)",
       "video_id": "bPpEnFWsjEc"
@@ -161,47 +161,47 @@
     "accounts": {
       "0": {
         "exhausted": false,
-        "inserts": 0,
-        "units": 12
+        "inserts": 2,
+        "units": 124
       }
     },
     "date": "2026-12-20",
-    "inserts": 0,
+    "inserts": 2,
     "keys": {
-      "0": 1
+      "0": 4
     },
     "searches": 0,
-    "units_used": 13
+    "units_used": 128
   },
   "skipped": {},
   "spotify": {
     "manual": {},
-    "manual_cleared_at": "2026-12-19T23:05:44+00:00"
+    "manual_cleared_at": "2026-12-20T14:41:41+00:00"
   },
   "stats": {
     "methods": {
       "ALBUM": {
-        "tried": 15,
+        "tried": 18,
         "won": 0
       },
       "ARTISTLESS": {
-        "tried": 16,
+        "tried": 19,
         "won": 1
       },
       "ARTISTS": {
-        "tried": 10,
+        "tried": 12,
         "won": 1
       },
       "BROKEN": {
-        "tried": 15,
+        "tried": 18,
         "won": 0
       },
       "CHANNEL": {
-        "tried": 52,
+        "tried": 55,
         "won": 15
       },
       "CLEANARTIST": {
-        "tried": 15,
+        "tried": 18,
         "won": 0
       },
       "COUNTRY": {
@@ -209,15 +209,15 @@
         "won": 0
       },
       "DESCTEXT": {
-        "tried": 15,
+        "tried": 18,
         "won": 0
       },
       "DETAIL": {
-        "tried": 237,
+        "tried": 241,
         "won": 0
       },
       "DUR+VER": {
-        "tried": 15,
+        "tried": 18,
         "won": 0
       },
       "DURATION": {
@@ -225,76 +225,76 @@
         "won": 0
       },
       "EXACT": {
-        "tried": 15,
+        "tried": 18,
         "won": 0
       },
       "FIELD": {
-        "tried": 15,
+        "tried": 18,
         "won": 0
       },
       "LINKED": {
-        "tried": 3,
+        "tried": 4,
         "won": 1
       },
       "LOOSE": {
-        "tried": 250,
-        "won": 13
+        "tried": 255,
+        "won": 14
       },
       "REVERSED": {
-        "tried": 237,
-        "won": 171
+        "tried": 241,
+        "won": 172
       },
       "SHORT": {
-        "tried": 4,
+        "tried": 5,
         "won": 0
       },
       "SINGLE": {
-        "tried": 43,
+        "tried": 45,
         "won": 14
       },
       "SLOWED": {
-        "tried": 4,
+        "tried": 5,
         "won": 0
       },
       "SONGTAG": {
-        "tried": 15,
+        "tried": 18,
         "won": 0
       },
       "STRICT": {
-        "tried": 562,
+        "tried": 567,
         "won": 316
       },
       "SUFFIX": {
-        "tried": 34,
+        "tried": 37,
         "won": 17
       },
       "TITLEONLY": {
-        "tried": 15,
+        "tried": 18,
         "won": 0
       },
       "TOPIC": {
-        "tried": 37,
+        "tried": 40,
         "won": 3
       },
       "TOPRESULT": {
-        "tried": 15,
+        "tried": 18,
         "won": 0
       },
       "UPLOADER": {
-        "tried": 15,
+        "tried": 18,
         "won": 0
       },
       "VARIANTS": {
-        "tried": 15,
+        "tried": 18,
         "won": 0
       },
       "WORDSET": {
-        "tried": 15,
+        "tried": 18,
         "won": 0
       }
     },
-    "runs": 22,
-    "total_added": 561
+    "runs": 23,
+    "total_added": 563
   },
   "synced": {
     "00CwU1aFGMxTA32HB02Ydj": {
@@ -404,6 +404,21 @@
       "spotify_id": "03r4cQ96bDiq9NYPnDtWzm",
       "youtube_added": true,
       "youtube_video_id": "-3S9pR1eDP4"
+    },
+    "04CbuWmUNUvKF6nUHypp8A": {
+      "added_at": "2026-12-20T14:41:41+00:00",
+      "artists": [
+        "DJ RA1ZY",
+        "-Prey"
+      ],
+      "family": "cromatico::djra1zy",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "CROMATICO (Slowed)",
+      "spotify_added": true,
+      "spotify_id": "04CbuWmUNUvKF6nUHypp8A",
+      "youtube_added": true,
+      "youtube_video_id": "XSlNYk4gVX8"
     },
     "05bWv4iUt1KaHtgc3T9FFM": {
       "added_at": "2026-12-13T05:22:12+00:00",
@@ -1676,7 +1691,7 @@
       "youtube_video_id": "Svx6-9HLEgQ"
     },
     "1BWVADC4sg6jXpnO2Le2SU": {
-      "added_at": "2026-12-13T08:56:32+00:00",
+      "added_at": "2026-12-20T14:41:06+00:00",
       "artists": [
         "SPORBLIX",
         "Pxter",
@@ -3941,6 +3956,23 @@
       "spotify_id": "3IkPUU6f9lormjwost4DcV",
       "youtube_added": true,
       "youtube_video_id": "AQY5uzauQug"
+    },
+    "3Km88qfNd7ZcccrA3A9ZvT": {
+      "added_at": "2026-12-20T14:41:24+00:00",
+      "artists": [
+        "Scythermane",
+        "Lili Xiong",
+        "DJ KVNXD",
+        "DJ DYLANFK"
+      ],
+      "family": "montagem cozes abece - vocal::scythermane",
+      "isrc": "",
+      "method": "LOOSE",
+      "name": "MONTAGEM COZES ABECE - Vocal Remix",
+      "spotify_added": true,
+      "spotify_id": "3Km88qfNd7ZcccrA3A9ZvT",
+      "youtube_added": true,
+      "youtube_video_id": "ylXqq_LxXEA"
     },
     "3LVWYbR4uU6i7qB5FP5qGq": {
       "added_at": "2026-12-15T05:25:51+00:00",
@@ -6495,7 +6527,7 @@
       "youtube_video_id": "D99PMl0ELSY"
     },
     "5crVDuVxDIj8L7hExV8qHF": {
-      "added_at": "2026-12-13T08:37:29+00:00",
+      "added_at": "2026-12-20T14:41:03+00:00",
       "artists": [
         "QMIIR",
         "DJ Zarek",
@@ -8765,7 +8797,7 @@
       "youtube_video_id": "BtU4RJYoSB4"
     },
     "7xEI8DdQZlbcLlg8vdZoYS": {
-      "added_at": "2026-12-13T08:50:36+00:00",
+      "added_at": "2026-12-20T14:41:03+00:00",
       "artists": [
         "Kverz"
       ],
@@ -8849,7 +8881,7 @@
         "Pxter",
         "Anitor"
       ],
-      "last_try": "2026-12-13T08:56:27+00:00",
+      "last_try": "2026-12-20T14:41:06+00:00",
       "name": "K.wav - Slowed + Reverb",
       "spotify_id": "1BWVADC4sg6jXpnO2Le2SU",
       "tried_methods": [
@@ -8878,7 +8910,7 @@
         "ALBUM",
         "TOPRESULT"
       ],
-      "tries": 1
+      "tries": 2
     },
     "1S4P8PTYh4GbSMwlGsBlfi": {
       "artists": [
@@ -9032,7 +9064,7 @@
         "Irokz",
         "KINGXND"
       ],
-      "last_try": "2026-12-13T08:37:23+00:00",
+      "last_try": "2026-12-20T14:41:03+00:00",
       "name": "YALA FUNK",
       "spotify_id": "5crVDuVxDIj8L7hExV8qHF",
       "tried_methods": [
@@ -9060,7 +9092,7 @@
         "ALBUM",
         "TOPRESULT"
       ],
-      "tries": 1
+      "tries": 2
     },
     "6O1Ij6gQFtcAV05sgYg4z0": {
       "artists": [
@@ -9098,7 +9130,7 @@
       "artists": [
         "Kverz"
       ],
-      "last_try": "2026-12-13T08:50:30+00:00",
+      "last_try": "2026-12-20T14:41:03+00:00",
       "name": "DELINCUENTE",
       "spotify_id": "7xEI8DdQZlbcLlg8vdZoYS",
       "tried_methods": [
@@ -9126,10 +9158,10 @@
         "ALBUM",
         "TOPRESULT"
       ],
-      "tries": 1
+      "tries": 2
     }
   },
-  "updated_at": "2026-12-20T08:14:45+00:00",
+  "updated_at": "2026-12-20T14:42:09+00:00",
   "version": 1,
   "version_duplicates": {
     "00Cp8KiC8Y6chEQN87jTxz": {
