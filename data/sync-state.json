@@ -161,22 +161,22 @@
     "accounts": {
       "0": {
         "exhausted": false,
-        "inserts": 0,
-        "units": 12
+        "inserts": 1,
+        "units": 74
       }
     },
     "date": "2026-12-22",
-    "inserts": 0,
+    "inserts": 1,
     "keys": {
-      "0": 1
+      "0": 2
     },
     "searches": 0,
-    "units_used": 13
+    "units_used": 76
   },
   "skipped": {},
   "spotify": {
     "manual": {},
-    "manual_cleared_at": "2026-12-21T08:59:56+00:00"
+    "manual_cleared_at": "2026-12-22T20:28:27+00:00"
   },
   "stats": {
     "methods": {
@@ -213,7 +213,7 @@
         "won": 0
       },
       "DETAIL": {
-        "tried": 243,
+        "tried": 244,
         "won": 0
       },
       "DUR+VER": {
@@ -237,12 +237,12 @@
         "won": 1
       },
       "LOOSE": {
-        "tried": 257,
+        "tried": 258,
         "won": 14
       },
       "REVERSED": {
-        "tried": 243,
-        "won": 172
+        "tried": 244,
+        "won": 173
       },
       "SHORT": {
         "tried": 5,
@@ -261,7 +261,7 @@
         "won": 0
       },
       "STRICT": {
-        "tried": 570,
+        "tried": 571,
         "won": 317
       },
       "SUFFIX": {
@@ -293,8 +293,8 @@
         "won": 0
       }
     },
-    "runs": 27,
-    "total_added": 564
+    "runs": 28,
+    "total_added": 565
   },
   "synced": {
     "00CwU1aFGMxTA32HB02Ydj": {
@@ -4969,6 +4969,21 @@
       "youtube_added": true,
       "youtube_video_id": "Z4_nSqbdsaQ"
     },
+    "4Bdnjjt0CcD3TF8qaLOYOZ": {
+      "added_at": "2026-12-22T20:28:27+00:00",
+      "artists": [
+        "WUYS",
+        "KIT"
+      ],
+      "family": "funk zora::wuys",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "FUNK ZORA (Slowed)",
+      "spotify_added": true,
+      "spotify_id": "4Bdnjjt0CcD3TF8qaLOYOZ",
+      "youtube_added": true,
+      "youtube_video_id": "YO4S8xj05og"
+    },
     "4C25bndRjXlGfp1cgZu5tx": {
       "added_at": "2026-11-11T21:33:18+00:00",
       "artists": [
@@ -9175,7 +9190,7 @@
       "tries": 2
     }
   },
-  "updated_at": "2026-12-22T08:57:50+00:00",
+  "updated_at": "2026-12-22T20:28:54+00:00",
   "version": 1,
   "version_duplicates": {
     "00Cp8KiC8Y6chEQN87jTxz": {
@@ -9275,6 +9290,19 @@
       "kept_spotify_id": "4bDKFsKGWEWkxWUDhDsvfC",
       "name": "SOMBRA AZUL - SLOWED",
       "spotify_id": "0eQKjrc1h5a5czPhfgzcCq"
+    },
+    "0hErnfU85jPJJvwZKO35dL": {
+      "artists": [
+        "Zericxxn",
+        "CASAP",
+        "CHIEF DORO"
+      ],
+      "at": "2026-12-22T20:28:27+00:00",
+      "family": "bailando::zericxxn",
+      "kept_name": "BAILANDO",
+      "kept_spotify_id": "39co5DK91SXq9FCotxhPPU",
+      "name": "BAILANDO - Slowed",
+      "spotify_id": "0hErnfU85jPJJvwZKO35dL"
     },
     "0hKY32yRflPms7CAizMVdq": {
       "artists": [
