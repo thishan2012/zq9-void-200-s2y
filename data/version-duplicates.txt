@@ -1,4 +1,4 @@
-# 97 track(s) skipped: another version of the same song was already added (2026-12-22T20:28:54+00:00).
+# 97 track(s) skipped: another version of the same song was already added (2026-12-23T00:45:32+00:00).
 # The FIRST version found wins. To reconsider them, run the workflow
 # with reset = versions (or reset = all to start completely over).
 
@@ -33,6 +33,10 @@ SKIPPED  h6itam, n7san7os, Mc Menor Do Alvorada - MONTAGEM MONARCA
 SKIPPED  TSVKI, Dynamiqs. - SOMBRA AZUL - SLOWED
          kept instead: SOMBRA AZUL
          https://open.spotify.com/track/0eQKjrc1h5a5czPhfgzcCq
+
+SKIPPED  Zericxxn, CASAP, CHIEF DORO - BAILANDO - Slowed
+         kept instead: BAILANDO
+         https://open.spotify.com/track/0hErnfU85jPJJvwZKO35dL
 
 SKIPPED  Raiden, dexdmoon, XENO XID, TRXSHBXY, MC Ombrinho - FUNK TONTO - Slowed
          kept instead: FUNK TONTO
@@ -385,8 +389,4 @@ SKIPPED  Flame Runner - Chama Suave
 SKIPPED  Avenxir, SUNJI - MONTAGEM GUERREIRO
          kept instead: MONTAGEM GUERREIRO - Slowed
          https://open.spotify.com/track/7pjRwFOevoURAlBRUtTLDd
-
-SKIPPED  Zericxxn, CASAP, CHIEF DORO - BAILANDO - Slowed
-         kept instead: BAILANDO
-         https://open.spotify.com/track/0hErnfU85jPJJvwZKO35dL
 
