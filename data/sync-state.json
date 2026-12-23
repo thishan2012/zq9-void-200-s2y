@@ -162,21 +162,21 @@
       "0": {
         "exhausted": false,
         "inserts": 1,
-        "units": 86
+        "units": 62
       }
     },
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "inserts": 1,
     "keys": {
-      "0": 2
+      "0": 1
     },
     "searches": 0,
-    "units_used": 88
+    "units_used": 63
   },
   "skipped": {},
   "spotify": {
     "manual": {},
-    "manual_cleared_at": "2026-12-22T20:28:27+00:00"
+    "manual_cleared_at": "2026-12-23T08:51:14+00:00"
   },
   "stats": {
     "methods": {
@@ -213,7 +213,7 @@
         "won": 0
       },
       "DETAIL": {
-        "tried": 244,
+        "tried": 245,
         "won": 0
       },
       "DUR+VER": {
@@ -237,12 +237,12 @@
         "won": 1
       },
       "LOOSE": {
-        "tried": 258,
+        "tried": 259,
         "won": 14
       },
       "REVERSED": {
-        "tried": 244,
-        "won": 173
+        "tried": 245,
+        "won": 174
       },
       "SHORT": {
         "tried": 5,
@@ -261,7 +261,7 @@
         "won": 0
       },
       "STRICT": {
-        "tried": 571,
+        "tried": 572,
         "won": 317
       },
       "SUFFIX": {
@@ -293,8 +293,8 @@
         "won": 0
       }
     },
-    "runs": 29,
-    "total_added": 565
+    "runs": 30,
+    "total_added": 566
   },
   "synced": {
     "00CwU1aFGMxTA32HB02Ydj": {
@@ -4955,6 +4955,21 @@
       "youtube_added": true,
       "youtube_video_id": "y1WU8uG4TDc"
     },
+    "4AjOqQClPGDn6NHYqg9308": {
+      "added_at": "2026-12-23T08:51:14+00:00",
+      "artists": [
+        "BellyJay",
+        "YXII"
+      ],
+      "family": "chema::bellyjay",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "CHEMA",
+      "spotify_added": true,
+      "spotify_id": "4AjOqQClPGDn6NHYqg9308",
+      "youtube_added": true,
+      "youtube_video_id": "Q5WraC3Kg4s"
+    },
     "4BC2zLt6239G98pIYbplSe": {
       "added_at": "2026-12-13T08:45:11+00:00",
       "artists": [
@@ -9190,7 +9205,7 @@
       "tries": 2
     }
   },
-  "updated_at": "2026-12-23T00:45:32+00:00",
+  "updated_at": "2026-12-23T08:51:42+00:00",
   "version": 1,
   "version_duplicates": {
     "00Cp8KiC8Y6chEQN87jTxz": {
