@@ -162,7 +162,7 @@
       "0": {
         "exhausted": false,
         "inserts": 8,
-        "units": 412
+        "units": 424
       }
     },
     "date": "2026-12-25",
@@ -171,7 +171,7 @@
       "0": 8
     },
     "searches": 0,
-    "units_used": 420
+    "units_used": 432
   },
   "skipped": {},
   "spotify": {
@@ -293,7 +293,7 @@
         "won": 0
       }
     },
-    "runs": 36,
+    "runs": 37,
     "total_added": 574
   },
   "synced": {
@@ -9329,7 +9329,7 @@
       "tries": 2
     }
   },
-  "updated_at": "2026-12-25T09:06:41+00:00",
+  "updated_at": "2026-12-25T19:52:06+00:00",
   "version": 1,
   "version_duplicates": {
     "00Cp8KiC8Y6chEQN87jTxz": {
