@@ -161,22 +161,22 @@
     "accounts": {
       "0": {
         "exhausted": false,
-        "inserts": 8,
-        "units": 424
+        "inserts": 10,
+        "units": 536
       }
     },
     "date": "2026-12-25",
-    "inserts": 8,
+    "inserts": 10,
     "keys": {
-      "0": 8
+      "0": 10
     },
     "searches": 0,
-    "units_used": 432
+    "units_used": 546
   },
   "skipped": {},
   "spotify": {
     "manual": {},
-    "manual_cleared_at": "2026-12-25T09:06:14+00:00"
+    "manual_cleared_at": "2026-12-26T00:02:49+00:00"
   },
   "stats": {
     "methods": {
@@ -261,8 +261,8 @@
         "won": 0
       },
       "STRICT": {
-        "tried": 580,
-        "won": 317
+        "tried": 582,
+        "won": 319
       },
       "SUFFIX": {
         "tried": 39,
@@ -293,8 +293,8 @@
         "won": 0
       }
     },
-    "runs": 37,
-    "total_added": 574
+    "runs": 38,
+    "total_added": 576
   },
   "synced": {
     "00CwU1aFGMxTA32HB02Ydj": {
@@ -2129,6 +2129,22 @@
       "spotify_id": "1TRtF78c1H33XEdI3HL8oY",
       "youtube_added": true,
       "youtube_video_id": "u5S_zzza_bQ"
+    },
+    "1U1gxXvfkyu4VObwftBwan": {
+      "added_at": "2026-12-26T00:02:49+00:00",
+      "artists": [
+        "sma$her",
+        "NVYE",
+        "Clayzn"
+      ],
+      "family": "karai::smaher",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "KARAI",
+      "spotify_added": true,
+      "spotify_id": "1U1gxXvfkyu4VObwftBwan",
+      "youtube_added": true,
+      "youtube_video_id": "D-6S-jS6cpM"
     },
     "1Un1WVE52eaDIGRXNQqGej": {
       "added_at": "2026-12-14T05:24:07+00:00",
@@ -4570,6 +4586,21 @@
       "spotify_id": "3kRf9cmwxlLDGZvwYqm8ho",
       "youtube_added": true,
       "youtube_video_id": "z2GCMbSHRr8"
+    },
+    "3lWgasL3dOc96bvJ9J87cv": {
+      "added_at": "2026-12-26T00:02:31+00:00",
+      "artists": [
+        "gunbaou",
+        "ZMAJOR"
+      ],
+      "family": "tricky ii::gunbaou",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "tricky II - Super Slowed",
+      "spotify_added": true,
+      "spotify_id": "3lWgasL3dOc96bvJ9J87cv",
+      "youtube_added": true,
+      "youtube_video_id": "YgNHQUxRdVY"
     },
     "3m7jAhqRvAwCdeUJiIFnwt": {
       "added_at": "2026-12-14T05:28:07+00:00",
@@ -9329,7 +9360,7 @@
       "tries": 2
     }
   },
-  "updated_at": "2026-12-25T19:52:06+00:00",
+  "updated_at": "2026-12-26T00:03:17+00:00",
   "version": 1,
   "version_duplicates": {
     "00Cp8KiC8Y6chEQN87jTxz": {
