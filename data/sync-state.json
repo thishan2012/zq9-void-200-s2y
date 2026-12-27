@@ -174,22 +174,22 @@
     "accounts": {
       "0": {
         "exhausted": false,
-        "inserts": 3,
-        "units": 174
+        "inserts": 4,
+        "units": 236
       }
     },
     "date": "2026-12-27",
-    "inserts": 3,
+    "inserts": 4,
     "keys": {
-      "0": 151
+      "0": 152
     },
     "searches": 1,
-    "units_used": 325
+    "units_used": 388
   },
   "skipped": {},
   "spotify": {
     "manual": {},
-    "manual_cleared_at": "2026-12-26T18:55:04+00:00"
+    "manual_cleared_at": "2026-12-27T23:57:58+00:00"
   },
   "stats": {
     "methods": {
@@ -226,7 +226,7 @@
         "won": 0
       },
       "DETAIL": {
-        "tried": 261,
+        "tried": 262,
         "won": 0
       },
       "DUR+VER": {
@@ -250,12 +250,12 @@
         "won": 1
       },
       "LOOSE": {
-        "tried": 275,
+        "tried": 276,
         "won": 14
       },
       "REVERSED": {
-        "tried": 261,
-        "won": 181
+        "tried": 262,
+        "won": 182
       },
       "SHORT": {
         "tried": 7,
@@ -274,7 +274,7 @@
         "won": 0
       },
       "STRICT": {
-        "tried": 590,
+        "tried": 591,
         "won": 319
       },
       "SUFFIX": {
@@ -306,8 +306,8 @@
         "won": 0
       }
     },
-    "runs": 43,
-    "total_added": 577
+    "runs": 44,
+    "total_added": 578
   },
   "synced": {
     "00CwU1aFGMxTA32HB02Ydj": {
@@ -5997,6 +5997,20 @@
       "youtube_added": true,
       "youtube_video_id": "krxrv3TJ9QU"
     },
+    "51G0YXyJ00pl4dLjSIF8vX": {
+      "added_at": "2026-12-27T23:57:58+00:00",
+      "artists": [
+        "UdieNnx"
+      ],
+      "family": "velvet::udiennx",
+      "isrc": "",
+      "method": "REVERSED",
+      "name": "Velvet - Super Slowed",
+      "spotify_added": true,
+      "spotify_id": "51G0YXyJ00pl4dLjSIF8vX",
+      "youtube_added": true,
+      "youtube_video_id": "8blkQ5OWXS8"
+    },
     "53MencRKmga6ymxKITh7AY": {
       "added_at": "2026-11-11T21:31:15+00:00",
       "artists": [
@@ -9315,7 +9329,7 @@
       "tries": 3
     }
   },
-  "updated_at": "2026-12-27T18:55:10+00:00",
+  "updated_at": "2026-12-27T23:58:12+00:00",
   "version": 1,
   "version_duplicates": {
     "00Cp8KiC8Y6chEQN87jTxz": {
