@@ -23,7 +23,7 @@
       "duration_s": 126,
       "methods": 24,
       "name": "K.wav - Slowed + Reverb",
-      "seen_at": "2026-12-20T14:41:06+00:00",
+      "seen_at": "2026-12-27T18:54:56+00:00",
       "spotify_id": "1BWVADC4sg6jXpnO2Le2SU",
       "title": "SPORBLIX, Pxter, Anitor - K.wav - Slowed + Reverb (Visualizer)",
       "video_id": "BR6TMcz61D0"
@@ -148,7 +148,7 @@
       "duration_s": 146,
       "methods": 23,
       "name": "DELINCUENTE",
-      "seen_at": "2026-12-20T14:41:03+00:00",
+      "seen_at": "2026-12-27T18:54:26+00:00",
       "spotify_id": "7xEI8DdQZlbcLlg8vdZoYS",
       "title": "Kverz — DELINCUENTE (Brazilian Funk)",
       "video_id": "bPpEnFWsjEc"
@@ -174,17 +174,17 @@
     "accounts": {
       "0": {
         "exhausted": false,
-        "inserts": 2,
-        "units": 112
+        "inserts": 3,
+        "units": 174
       }
     },
     "date": "2026-12-27",
-    "inserts": 2,
+    "inserts": 3,
     "keys": {
-      "0": 28
+      "0": 151
     },
-    "searches": 0,
-    "units_used": 140
+    "searches": 1,
+    "units_used": 325
   },
   "skipped": {},
   "spotify": {
@@ -194,27 +194,27 @@
   "stats": {
     "methods": {
       "ALBUM": {
-        "tried": 23,
+        "tried": 25,
         "won": 0
       },
       "ARTISTLESS": {
-        "tried": 25,
+        "tried": 28,
         "won": 1
       },
       "ARTISTS": {
-        "tried": 15,
+        "tried": 17,
         "won": 1
       },
       "BROKEN": {
-        "tried": 23,
+        "tried": 25,
         "won": 0
       },
       "CHANNEL": {
-        "tried": 62,
+        "tried": 65,
         "won": 15
       },
       "CLEANARTIST": {
-        "tried": 23,
+        "tried": 25,
         "won": 0
       },
       "COUNTRY": {
@@ -222,15 +222,15 @@
         "won": 0
       },
       "DESCTEXT": {
-        "tried": 23,
+        "tried": 25,
         "won": 0
       },
       "DETAIL": {
-        "tried": 258,
+        "tried": 261,
         "won": 0
       },
       "DUR+VER": {
-        "tried": 23,
+        "tried": 25,
         "won": 0
       },
       "DURATION": {
@@ -238,75 +238,75 @@
         "won": 0
       },
       "EXACT": {
-        "tried": 24,
+        "tried": 27,
         "won": 0
       },
       "FIELD": {
-        "tried": 23,
-        "won": 0
+        "tried": 26,
+        "won": 1
       },
       "LINKED": {
-        "tried": 4,
+        "tried": 5,
         "won": 1
       },
       "LOOSE": {
-        "tried": 272,
+        "tried": 275,
         "won": 14
       },
       "REVERSED": {
-        "tried": 258,
+        "tried": 261,
         "won": 181
       },
       "SHORT": {
-        "tried": 6,
-        "won": 0
-      },
-      "SINGLE": {
-        "tried": 50,
-        "won": 15
-      },
-      "SLOWED": {
         "tried": 7,
         "won": 0
       },
+      "SINGLE": {
+        "tried": 52,
+        "won": 15
+      },
+      "SLOWED": {
+        "tried": 8,
+        "won": 0
+      },
       "SONGTAG": {
-        "tried": 23,
+        "tried": 25,
         "won": 0
       },
       "STRICT": {
-        "tried": 587,
+        "tried": 590,
         "won": 319
       },
       "SUFFIX": {
-        "tried": 44,
+        "tried": 47,
         "won": 18
       },
       "TITLEONLY": {
-        "tried": 23,
+        "tried": 25,
         "won": 0
       },
       "TOPIC": {
-        "tried": 47,
+        "tried": 50,
         "won": 3
       },
       "TOPRESULT": {
-        "tried": 23,
+        "tried": 25,
         "won": 0
       },
       "UPLOADER": {
-        "tried": 24,
+        "tried": 27,
         "won": 1
       },
       "VARIANTS": {
-        "tried": 23,
+        "tried": 25,
         "won": 0
       },
       "WORDSET": {
-        "tried": 24,
+        "tried": 27,
         "won": 0
       }
     },
-    "runs": 42,
+    "runs": 43,
     "total_added": 577
   },
   "synced": {
@@ -1754,7 +1754,7 @@
       "youtube_video_id": "Svx6-9HLEgQ"
     },
     "1BWVADC4sg6jXpnO2Le2SU": {
-      "added_at": "2026-12-20T14:41:06+00:00",
+      "added_at": "2026-12-27T18:54:56+00:00",
       "artists": [
         "SPORBLIX",
         "Pxter",
@@ -6724,7 +6724,7 @@
       "youtube_video_id": "D99PMl0ELSY"
     },
     "5crVDuVxDIj8L7hExV8qHF": {
-      "added_at": "2026-12-20T14:41:03+00:00",
+      "added_at": "2026-12-27T18:54:05+00:00",
       "artists": [
         "QMIIR",
         "DJ Zarek",
@@ -6733,12 +6733,12 @@
       ],
       "family": "yala funk::qmiir",
       "isrc": "",
-      "method": "",
+      "method": "FIELD",
       "name": "YALA FUNK",
       "spotify_added": true,
       "spotify_id": "5crVDuVxDIj8L7hExV8qHF",
-      "youtube_added": false,
-      "youtube_video_id": ""
+      "youtube_added": true,
+      "youtube_video_id": "5aqmiY8f4WI"
     },
     "5cu6gONulxjvLYFrLvQbt4": {
       "added_at": "2026-12-15T05:23:25+00:00",
@@ -9023,7 +9023,7 @@
       "youtube_video_id": "BtU4RJYoSB4"
     },
     "7xEI8DdQZlbcLlg8vdZoYS": {
-      "added_at": "2026-12-20T14:41:03+00:00",
+      "added_at": "2026-12-27T18:54:26+00:00",
       "artists": [
         "Kverz"
       ],
@@ -9107,7 +9107,7 @@
         "Pxter",
         "Anitor"
       ],
-      "last_try": "2026-12-20T14:41:06+00:00",
+      "last_try": "2026-12-27T18:54:56+00:00",
       "name": "K.wav - Slowed + Reverb",
       "spotify_id": "1BWVADC4sg6jXpnO2Le2SU",
       "tried_methods": [
@@ -9136,7 +9136,7 @@
         "ALBUM",
         "TOPRESULT"
       ],
-      "tries": 2
+      "tries": 3
     },
     "1S4P8PTYh4GbSMwlGsBlfi": {
       "artists": [
@@ -9248,43 +9248,6 @@
       ],
       "tries": 3
     },
-    "5crVDuVxDIj8L7hExV8qHF": {
-      "artists": [
-        "QMIIR",
-        "DJ Zarek",
-        "Irokz",
-        "KINGXND"
-      ],
-      "last_try": "2026-12-20T14:41:03+00:00",
-      "name": "YALA FUNK",
-      "spotify_id": "5crVDuVxDIj8L7hExV8qHF",
-      "tried_methods": [
-        "STRICT",
-        "LOOSE",
-        "DETAIL",
-        "REVERSED",
-        "SINGLE",
-        "CHANNEL",
-        "TOPIC",
-        "SUFFIX",
-        "ARTISTS",
-        "ARTISTLESS",
-        "EXACT",
-        "WORDSET",
-        "UPLOADER",
-        "FIELD",
-        "VARIANTS",
-        "DUR+VER",
-        "CLEANARTIST",
-        "TITLEONLY",
-        "SONGTAG",
-        "DESCTEXT",
-        "BROKEN",
-        "ALBUM",
-        "TOPRESULT"
-      ],
-      "tries": 2
-    },
     "6L1CeWjw7orUuvjYB2IVZ2": {
       "artists": [
         "jendyl plays"
@@ -9321,7 +9284,7 @@
       "artists": [
         "Kverz"
       ],
-      "last_try": "2026-12-20T14:41:03+00:00",
+      "last_try": "2026-12-27T18:54:26+00:00",
       "name": "DELINCUENTE",
       "spotify_id": "7xEI8DdQZlbcLlg8vdZoYS",
       "tried_methods": [
@@ -9349,10 +9312,10 @@
         "ALBUM",
         "TOPRESULT"
       ],
-      "tries": 2
+      "tries": 3
     }
   },
-  "updated_at": "2026-12-27T08:54:27+00:00",
+  "updated_at": "2026-12-27T18:55:10+00:00",
   "version": 1,
   "version_duplicates": {
     "00Cp8KiC8Y6chEQN87jTxz": {
