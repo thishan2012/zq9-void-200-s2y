@@ -33,14 +33,14 @@
         "VXNGXANCE",
         "TR4YM4N3"
       ],
-      "channel": "Brayden_Edits22",
-      "duration_s": 21,
+      "channel": "Meow_Edits",
+      "duration_s": 22,
       "methods": 24,
       "name": "NA PARADA - Super Slowed",
-      "seen_at": "2026-12-22T08:57:23+00:00",
+      "seen_at": "2026-12-29T09:41:06+00:00",
       "spotify_id": "1S4P8PTYh4GbSMwlGsBlfi",
-      "title": "That’s our Matthew Lillard | Stu Macher edit | Matthew Lillard edit | NA PARADA SUPER SLOWED",
-      "video_id": "5g-FdzrR5c4"
+      "title": "NA PARADA//SUPER SLOWED//REVERB//SPECTRUM REMIX//#avee_player #bass #bassboosted #shorts",
+      "video_id": "n4Qv-1D670I"
     },
     "27727GzuI1l7RRhGR5LX3x": {
       "artists": [
@@ -60,14 +60,14 @@
         "PHONK ジ AROUND",
         "Akuma Records"
       ],
-      "channel": "Trap Woofer",
-      "duration_s": 58,
+      "channel": "ℝ𝔻_𝔼𝕕𝕚𝕥𝕫𝟚𝟜",
+      "duration_s": 14,
       "methods": 24,
       "name": "MONTAGEM SPREE",
-      "seen_at": "2026-12-22T08:57:23+00:00",
+      "seen_at": "2026-12-29T09:40:35+00:00",
       "spotify_id": "3aTyFs42hf7UwhQwHHOkf0",
-      "title": "PHONK ジ AROUND, Akuma Records & onxst - MONTAGEM SPREE (HARDSTYLE)",
-      "video_id": "NLZR92rJVk8"
+      "title": "SONG: MONTAGEM SPREE❤️‍🔥 #4k #edit",
+      "video_id": "Z6AgjyF8-4o"
     },
     "48QWXzmXQnSCT4M4DmRiKz": {
       "artists": [
@@ -175,14 +175,16 @@
       "0": {
         "exhausted": false,
         "inserts": 0,
-        "units": 24
+        "units": 12
       }
     },
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "inserts": 0,
-    "keys": {},
+    "keys": {
+      "0": 18
+    },
     "searches": 0,
-    "units_used": 24
+    "units_used": 30
   },
   "skipped": {},
   "spotify": {
@@ -192,43 +194,43 @@
   "stats": {
     "methods": {
       "ALBUM": {
-        "tried": 25,
+        "tried": 27,
         "won": 0
       },
       "ARTISTLESS": {
-        "tried": 28,
+        "tried": 30,
         "won": 1
       },
       "ARTISTS": {
-        "tried": 17,
+        "tried": 19,
         "won": 1
       },
       "BROKEN": {
-        "tried": 25,
+        "tried": 27,
         "won": 0
       },
       "CHANNEL": {
-        "tried": 65,
+        "tried": 67,
         "won": 15
       },
       "CLEANARTIST": {
-        "tried": 25,
+        "tried": 27,
         "won": 0
       },
       "COUNTRY": {
-        "tried": 2,
+        "tried": 3,
         "won": 0
       },
       "DESCTEXT": {
-        "tried": 25,
+        "tried": 27,
         "won": 0
       },
       "DETAIL": {
-        "tried": 262,
+        "tried": 264,
         "won": 0
       },
       "DUR+VER": {
-        "tried": 25,
+        "tried": 27,
         "won": 0
       },
       "DURATION": {
@@ -236,11 +238,11 @@
         "won": 0
       },
       "EXACT": {
-        "tried": 27,
+        "tried": 29,
         "won": 0
       },
       "FIELD": {
-        "tried": 26,
+        "tried": 28,
         "won": 1
       },
       "LINKED": {
@@ -248,11 +250,11 @@
         "won": 1
       },
       "LOOSE": {
-        "tried": 276,
+        "tried": 278,
         "won": 14
       },
       "REVERSED": {
-        "tried": 262,
+        "tried": 264,
         "won": 182
       },
       "SHORT": {
@@ -260,51 +262,51 @@
         "won": 0
       },
       "SINGLE": {
-        "tried": 52,
+        "tried": 54,
         "won": 15
       },
       "SLOWED": {
-        "tried": 8,
+        "tried": 9,
         "won": 0
       },
       "SONGTAG": {
-        "tried": 25,
+        "tried": 27,
         "won": 0
       },
       "STRICT": {
-        "tried": 591,
+        "tried": 593,
         "won": 319
       },
       "SUFFIX": {
-        "tried": 47,
+        "tried": 49,
         "won": 18
       },
       "TITLEONLY": {
-        "tried": 25,
+        "tried": 27,
         "won": 0
       },
       "TOPIC": {
-        "tried": 50,
+        "tried": 52,
         "won": 3
       },
       "TOPRESULT": {
-        "tried": 25,
+        "tried": 27,
         "won": 0
       },
       "UPLOADER": {
-        "tried": 27,
+        "tried": 29,
         "won": 1
       },
       "VARIANTS": {
-        "tried": 25,
+        "tried": 27,
         "won": 0
       },
       "WORDSET": {
-        "tried": 27,
+        "tried": 29,
         "won": 0
       }
     },
-    "runs": 46,
+    "runs": 47,
     "total_added": 578
   },
   "synced": {
@@ -2113,7 +2115,7 @@
       "youtube_video_id": "Ms-77-Xse-8"
     },
     "1S4P8PTYh4GbSMwlGsBlfi": {
-      "added_at": "2026-12-22T08:57:23+00:00",
+      "added_at": "2026-12-29T09:41:06+00:00",
       "artists": [
         "VXNGXANCE",
         "TR4YM4N3"
@@ -4369,7 +4371,7 @@
       "youtube_video_id": "XdM_V0JxufY"
     },
     "3aTyFs42hf7UwhQwHHOkf0": {
-      "added_at": "2026-12-22T08:57:23+00:00",
+      "added_at": "2026-12-29T09:40:35+00:00",
       "artists": [
         "PHONK ジ AROUND",
         "Akuma Records"
@@ -9155,7 +9157,7 @@
         "VXNGXANCE",
         "TR4YM4N3"
       ],
-      "last_try": "2026-12-22T08:57:23+00:00",
+      "last_try": "2026-12-29T09:41:06+00:00",
       "name": "NA PARADA - Super Slowed",
       "spotify_id": "1S4P8PTYh4GbSMwlGsBlfi",
       "tried_methods": [
@@ -9184,14 +9186,14 @@
         "ALBUM",
         "TOPRESULT"
       ],
-      "tries": 2
+      "tries": 3
     },
     "3aTyFs42hf7UwhQwHHOkf0": {
       "artists": [
         "PHONK ジ AROUND",
         "Akuma Records"
       ],
-      "last_try": "2026-12-22T08:57:23+00:00",
+      "last_try": "2026-12-29T09:40:35+00:00",
       "name": "MONTAGEM SPREE",
       "spotify_id": "3aTyFs42hf7UwhQwHHOkf0",
       "tried_methods": [
@@ -9220,7 +9222,7 @@
         "ALBUM",
         "TOPRESULT"
       ],
-      "tries": 2
+      "tries": 3
     },
     "48QWXzmXQnSCT4M4DmRiKz": {
       "artists": [
@@ -9327,7 +9329,7 @@
       "tries": 3
     }
   },
-  "updated_at": "2026-12-28T23:51:28+00:00",
+  "updated_at": "2026-12-29T09:41:34+00:00",
   "version": 1,
   "version_duplicates": {
     "00Cp8KiC8Y6chEQN87jTxz": {
