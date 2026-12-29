@@ -174,22 +174,22 @@
     "accounts": {
       "0": {
         "exhausted": false,
-        "inserts": 0,
-        "units": 12
+        "inserts": 2,
+        "units": 124
       }
     },
     "date": "2026-12-29",
-    "inserts": 0,
+    "inserts": 2,
     "keys": {
-      "0": 18
+      "0": 22
     },
     "searches": 0,
-    "units_used": 30
+    "units_used": 146
   },
   "skipped": {},
   "spotify": {
     "manual": {},
-    "manual_cleared_at": "2026-12-27T23:57:58+00:00"
+    "manual_cleared_at": "2026-12-29T21:16:21+00:00"
   },
   "stats": {
     "methods": {
@@ -210,8 +210,8 @@
         "won": 0
       },
       "CHANNEL": {
-        "tried": 67,
-        "won": 15
+        "tried": 68,
+        "won": 16
       },
       "CLEANARTIST": {
         "tried": 27,
@@ -226,7 +226,7 @@
         "won": 0
       },
       "DETAIL": {
-        "tried": 264,
+        "tried": 265,
         "won": 0
       },
       "DUR+VER": {
@@ -250,11 +250,11 @@
         "won": 1
       },
       "LOOSE": {
-        "tried": 278,
+        "tried": 279,
         "won": 14
       },
       "REVERSED": {
-        "tried": 264,
+        "tried": 265,
         "won": 182
       },
       "SHORT": {
@@ -262,7 +262,7 @@
         "won": 0
       },
       "SINGLE": {
-        "tried": 54,
+        "tried": 55,
         "won": 15
       },
       "SLOWED": {
@@ -274,8 +274,8 @@
         "won": 0
       },
       "STRICT": {
-        "tried": 593,
-        "won": 319
+        "tried": 595,
+        "won": 320
       },
       "SUFFIX": {
         "tried": 49,
@@ -306,8 +306,8 @@
         "won": 0
       }
     },
-    "runs": 47,
-    "total_added": 578
+    "runs": 48,
+    "total_added": 580
   },
   "synced": {
     "00CwU1aFGMxTA32HB02Ydj": {
@@ -1536,6 +1536,23 @@
       "youtube_added": true,
       "youtube_video_id": "qksY6uW1BbI"
     },
+    "0vxqdp0OHZZfgkuc0L04h8": {
+      "added_at": "2026-12-29T21:16:01+00:00",
+      "artists": [
+        "DJ KVNXD",
+        "DJ DYLANFK",
+        "DJ MuRaX",
+        "WILBUR"
+      ],
+      "family": "montagem fluxes abece::djkvnxd",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "MONTAGEM FLUXES ABECE - Slowed",
+      "spotify_added": true,
+      "spotify_id": "0vxqdp0OHZZfgkuc0L04h8",
+      "youtube_added": true,
+      "youtube_video_id": "DANCw0b-T34"
+    },
     "10z52xozrPfGbZn03QujvJ": {
       "added_at": "2026-12-13T05:18:24+00:00",
       "artists": [
@@ -1661,6 +1678,22 @@
       "spotify_id": "13lLDJet9jkET66w2ecGsk",
       "youtube_added": true,
       "youtube_video_id": "5qJ1c-lI32Y"
+    },
+    "14E3lku8HSiGA1K8b9Tn62": {
+      "added_at": "2026-12-29T21:16:21+00:00",
+      "artists": [
+        "-Prey",
+        "teruzone",
+        "KGJ"
+      ],
+      "family": "mtg ohaum::prey",
+      "isrc": "",
+      "method": "CHANNEL",
+      "name": "MTG OHAUM (Ultra Slowed)",
+      "spotify_added": true,
+      "spotify_id": "14E3lku8HSiGA1K8b9Tn62",
+      "youtube_added": true,
+      "youtube_video_id": "QYccNgl2LT0"
     },
     "15DBmvOH2AbBPiljEY0HR1": {
       "added_at": "2026-12-13T08:45:49+00:00",
@@ -9329,7 +9362,7 @@
       "tries": 3
     }
   },
-  "updated_at": "2026-12-29T09:41:34+00:00",
+  "updated_at": "2026-12-29T21:16:49+00:00",
   "version": 1,
   "version_duplicates": {
     "00Cp8KiC8Y6chEQN87jTxz": {
