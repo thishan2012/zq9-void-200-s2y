@@ -1,4 +1,4 @@
-# 99 track(s) skipped: another version of the same song was already added (2026-12-31T09:30:58+00:00).
+# 99 track(s) skipped: another version of the same song was already added (2026-12-31T20:56:54+00:00).
 # The FIRST version found wins. To reconsider them, run the workflow
 # with reset = versions (or reset = all to start completely over).
 
@@ -218,6 +218,10 @@ SKIPPED  notdjfake, DJ SXD, drexxst - MTG DIABÓLICA - Slowed
          kept instead: MTG DIABÓLICA
          https://open.spotify.com/track/41VUZsSkeASHMCE5U3BFBw
 
+SKIPPED  bxkq - MI LUZ
+         kept instead: MI LUZ - Slowed
+         https://open.spotify.com/track/42tn9eNqEpPzfQfXtYLtDe
+
 SKIPPED  DJ FKU - MONTAGEM ECLIPSE
          kept instead: MONTAGEM ECLIPSE - Slowed
          https://open.spotify.com/track/45u8UpBqkFm94tEuMi28KP
@@ -393,8 +397,4 @@ SKIPPED  Flame Runner - Chama Suave
 SKIPPED  Avenxir, SUNJI - MONTAGEM GUERREIRO
          kept instead: MONTAGEM GUERREIRO - Slowed
          https://open.spotify.com/track/7pjRwFOevoURAlBRUtTLDd
-
-SKIPPED  bxkq - MI LUZ
-         kept instead: MI LUZ - Slowed
-         https://open.spotify.com/track/42tn9eNqEpPzfQfXtYLtDe
 
