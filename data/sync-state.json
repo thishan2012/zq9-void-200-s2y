@@ -174,20 +174,22 @@
     "accounts": {
       "0": {
         "exhausted": false,
-        "inserts": 0,
-        "units": 24
+        "inserts": 3,
+        "units": 162
       }
     },
-    "date": "2026-12-30",
-    "inserts": 0,
-    "keys": {},
+    "date": "2026-12-31",
+    "inserts": 3,
+    "keys": {
+      "0": 3
+    },
     "searches": 0,
-    "units_used": 24
+    "units_used": 165
   },
   "skipped": {},
   "spotify": {
     "manual": {},
-    "manual_cleared_at": "2026-12-29T21:16:21+00:00"
+    "manual_cleared_at": "2026-12-31T09:30:30+00:00"
   },
   "stats": {
     "methods": {
@@ -272,8 +274,8 @@
         "won": 0
       },
       "STRICT": {
-        "tried": 595,
-        "won": 320
+        "tried": 598,
+        "won": 323
       },
       "SUFFIX": {
         "tried": 49,
@@ -304,8 +306,8 @@
         "won": 0
       }
     },
-    "runs": 50,
-    "total_added": 580
+    "runs": 51,
+    "total_added": 583
   },
   "synced": {
     "00CwU1aFGMxTA32HB02Ydj": {
@@ -4019,6 +4021,20 @@
       "youtube_added": true,
       "youtube_video_id": "BCy749RCsr4"
     },
+    "3FfVsNgc9izmE3OludGStM": {
+      "added_at": "2026-12-31T09:30:30+00:00",
+      "artists": [
+        "Anitor"
+      ],
+      "family": "como candia::anitor",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "COMO CANDIA (Super Slowed)",
+      "spotify_added": true,
+      "spotify_id": "3FfVsNgc9izmE3OludGStM",
+      "youtube_added": true,
+      "youtube_video_id": "1SRRul5qs9I"
+    },
     "3Gs4VPVieQvahQxwtU7FI2": {
       "added_at": "2026-12-15T05:21:02+00:00",
       "artists": [
@@ -5731,6 +5747,23 @@
       "spotify_id": "4iRGOPSFgEFOphkqY6ryCC",
       "youtube_added": true,
       "youtube_video_id": "lrcbKqwr85s"
+    },
+    "4kDGi75vEKJlLNu36i3IgX": {
+      "added_at": "2026-12-31T09:29:54+00:00",
+      "artists": [
+        "NTLXSQ?",
+        "?VLNS?",
+        "RONVXER",
+        "TRXSHBXY"
+      ],
+      "family": "montagem polychrome::ntlxsq",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "MONTAGEM POLYCHROME - Super Slowed",
+      "spotify_added": true,
+      "spotify_id": "4kDGi75vEKJlLNu36i3IgX",
+      "youtube_added": true,
+      "youtube_video_id": "aFVrKk6rAaU"
     },
     "4kd1devPW5ubvrQh3st1ZR": {
       "added_at": "2026-12-14T05:21:25+00:00",
@@ -7979,6 +8012,22 @@
       "youtube_added": true,
       "youtube_video_id": "UHG06jt9Diw"
     },
+    "6o14wDuea4PlUtLhR45YPT": {
+      "added_at": "2026-12-31T09:30:12+00:00",
+      "artists": [
+        "HARDX",
+        "NX!ZE",
+        "HRXSTAL"
+      ],
+      "family": "electrosouls::hardx",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "ELECTROSOULS",
+      "spotify_added": true,
+      "spotify_id": "6o14wDuea4PlUtLhR45YPT",
+      "youtube_added": true,
+      "youtube_video_id": "wkjubXo1efU"
+    },
     "6pQ3YxM63YiFUJTHNBoc8Q": {
       "added_at": "2026-11-11T21:35:32+00:00",
       "artists": [
@@ -9360,7 +9409,7 @@
       "tries": 3
     }
   },
-  "updated_at": "2026-12-30T20:48:17+00:00",
+  "updated_at": "2026-12-31T09:30:58+00:00",
   "version": 1,
   "version_duplicates": {
     "00Cp8KiC8Y6chEQN87jTxz": {
@@ -10033,6 +10082,17 @@
       "kept_spotify_id": "0bOk99yLFvoO95Tjz57FgS",
       "name": "MTG DIABÓLICA - Slowed",
       "spotify_id": "41VUZsSkeASHMCE5U3BFBw"
+    },
+    "42tn9eNqEpPzfQfXtYLtDe": {
+      "artists": [
+        "bxkq"
+      ],
+      "at": "2026-12-31T09:29:36+00:00",
+      "family": "mi luz::bxkq",
+      "kept_name": "MI LUZ - Slowed",
+      "kept_spotify_id": "7qnjDKNPIVlcWO2Q8IHk6f",
+      "name": "MI LUZ",
+      "spotify_id": "42tn9eNqEpPzfQfXtYLtDe"
     },
     "45u8UpBqkFm94tEuMi28KP": {
       "artists": [
