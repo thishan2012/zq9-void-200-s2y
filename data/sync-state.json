@@ -174,22 +174,22 @@
     "accounts": {
       "0": {
         "exhausted": false,
-        "inserts": 3,
-        "units": 174
+        "inserts": 2,
+        "units": 112
       }
     },
-    "date": "2026-12-31",
-    "inserts": 3,
+    "date": "2027-01-01",
+    "inserts": 2,
     "keys": {
-      "0": 3
+      "0": 2
     },
     "searches": 0,
-    "units_used": 177
+    "units_used": 114
   },
   "skipped": {},
   "spotify": {
     "manual": {},
-    "manual_cleared_at": "2026-12-31T09:30:30+00:00"
+    "manual_cleared_at": "2027-01-01T09:50:56+00:00"
   },
   "stats": {
     "methods": {
@@ -274,8 +274,8 @@
         "won": 0
       },
       "STRICT": {
-        "tried": 598,
-        "won": 323
+        "tried": 600,
+        "won": 325
       },
       "SUFFIX": {
         "tried": 49,
@@ -306,8 +306,8 @@
         "won": 0
       }
     },
-    "runs": 52,
-    "total_added": 583
+    "runs": 53,
+    "total_added": 585
   },
   "synced": {
     "00CwU1aFGMxTA32HB02Ydj": {
@@ -1785,6 +1785,21 @@
       "spotify_id": "1ArGPdjgSx2G27XvL1EiQa",
       "youtube_added": true,
       "youtube_video_id": "Svx6-9HLEgQ"
+    },
+    "1AuMZxQ5X3kDBpKgnJxGuE": {
+      "added_at": "2027-01-01T09:50:40+00:00",
+      "artists": [
+        "ICEDMANE",
+        "DYSMANE"
+      ],
+      "family": "funk rugido::icedmane",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "FUNK RUGIDO (SLOWED)",
+      "spotify_added": true,
+      "spotify_id": "1AuMZxQ5X3kDBpKgnJxGuE",
+      "youtube_added": true,
+      "youtube_video_id": "0fcoBrrExlQ"
     },
     "1BWVADC4sg6jXpnO2Le2SU": {
       "added_at": "2026-12-27T18:54:56+00:00",
@@ -8969,6 +8984,21 @@
       "youtube_added": true,
       "youtube_video_id": "a1YwkyCtkno"
     },
+    "7qxCXKFQfsU50MksPFnu5A": {
+      "added_at": "2027-01-01T09:50:56+00:00",
+      "artists": [
+        "NXNOSLIKX",
+        "Kazuha"
+      ],
+      "family": "fora no baile::nxnoslikx",
+      "isrc": "",
+      "method": "STRICT",
+      "name": "FORA NO BAILE",
+      "spotify_added": true,
+      "spotify_id": "7qxCXKFQfsU50MksPFnu5A",
+      "youtube_added": true,
+      "youtube_video_id": "i_wYsnDi5_8"
+    },
     "7rpoiOP2CMNFAk6zngJr7G": {
       "added_at": "2026-12-14T05:14:07+00:00",
       "artists": [
@@ -9409,7 +9439,7 @@
       "tries": 3
     }
   },
-  "updated_at": "2026-12-31T20:56:54+00:00",
+  "updated_at": "2027-01-01T09:51:23+00:00",
   "version": 1,
   "version_duplicates": {
     "00Cp8KiC8Y6chEQN87jTxz": {
